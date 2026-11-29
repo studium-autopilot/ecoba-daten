@@ -956,6 +956,55 @@
    "titel": "Notebook Matrizen Streuung Schiefe und Wölbung mit Ausgaben"
   },
   {
+   "sha256": "58fd2afd20c0298f79af8caf175c2a6487bdc82c6f7c0eb2bf4189684e88928b",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Daten Beispiel 1 Semikolon mit Kopfzeile"
+  },
+  {
+   "sha256": "c2d1e6418d8177c0c1f13ff06abba02b2a87066fbb42fd3c45994247ceda9371",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Daten Beispiel 1 Semikolon ohne Kopfzeile"
+  },
+  {
+   "sha256": "75c21bc40b21bfd8a2adeb3e72dea7038ffbf2e1fdbccc6277743b914af9b5ad",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Daten Beispiel 2 Leerzeichen ohne Kopfzeile"
+  },
+  {
+   "sha256": "4e306d86fd0c3d6d972d4a686968e76ab615ee451382ea6eae997dadc24655bf",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Daten Psychologie-Übung mit fehlenden Werten"
+  },
+  {
+   "sha256": "9722bccc6d30ebba5f5c414d60c3cf4f5cc260f7c18b40e2bee77bd7af63d65e",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Daten wagef Stundenlöhne Frauen"
+  },
+  {
+   "sha256": "c207f07ce3ceaaafb133290c94512c0a973c789439fd32233b9d74ea30c36452",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Notebook Einlesen Faktoren und Kontingenztabellen"
+  },
+  {
+   "sha256": "f97ab1745a05c5b9a1e776821de0c61e2fdd051caace71028d2b6bb49e536beb",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 5,
+   "titel": "Notebook Einlesen Faktoren und Kontingenztabellen mit Ausgaben"
+  },
+  {
    "sha256": "4d69635078b0cfc5902bfc7225c6363d99c035f7873e99ca9aa4c25fe663331c",
    "code": "S110",
    "art": "Literatur",
