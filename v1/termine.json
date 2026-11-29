@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -35,7 +35,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=38967&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-39062-237-20260901",
@@ -71,7 +71,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=39160&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-59526-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=59526&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-59527-237-20260901",
@@ -107,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=59527&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-61966-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=61966&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-90647-237-20260901",
@@ -143,7 +143,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-27"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -179,7 +179,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-25"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-27"
+   "geprueft": "2026-11-29"
   },
   {
    "id": "2026-10-14-uebungsgruppen-anmeldung-e101-vwl-ilias",
@@ -215,22 +215,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-10-19-tutorien-anmeldung-s110-datenanalyse-ilias",
-   "titel": "Tutorien-Anmeldung S110 Datenanalyse (ILIAS)",
-   "datum": "2026-10-23",
-   "bis": "2026-10-29",
-   "uhrzeit": "",
-   "ort": "ab 17:00 · bis 29.10., 23:59 · ILIAS-Kurs S110, Abschnitt 02 - Tutorien",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "S110",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
-   "quelle_text": "",
-   "info": "Anmeldung zu den Tutorien in S110 Explorative Datenanalyse, sechs Gruppen mit je 55 Plätzen. Im ILIAS-Kurs S110 unter „02 - Tutorien“ in eine Gruppe eintragen (direkter Beitritt).",
-   "geprueft": ""
-  },
-  {
    "id": "2026-10-27-athene-mentoring-anmeldung-freiwillig",
    "titel": "Athene Mentoring: Anmeldung für Studentinnen (freiwillig)",
    "datum": "2026-10-27",
@@ -245,91 +229,6 @@
    "quelle_url": "",
    "quelle_text": "Rundmail des Team Equity (Athene Mentoring) vom 27.10.2026",
    "info": "Mentoring-Programm des Team Equity für Frauen vom Bachelorstudium bis zur Professur, betreut von der nächsthöheren Qualifikationsstufe. Anmeldung mit dem Anmeldebogen des Team Equity.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-29-ausstellungseroeffnung-die-farben-des-kosmos-unimuseum",
-   "titel": "Ausstellungseröffnung „Die Farben des Kosmos“: Sonderausstellung des Unimuseums zum Tempel von Esna",
-   "datum": "2026-10-29",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "19:00 · Schlosskirche, Schloss Hohentübingen",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Museums der Universität Tübingen (MUT) und der Abteilung Ägyptologie vom 26.10.2026",
-   "info": "Eröffnung der Sonderausstellung des Universitätsmuseums über die restaurierten Farben des Tempels von Esna, mit Grußworten, Projektvorstellung und Umtrunk. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-29-data-science-lab-2-s110-am-donnerstag-statt-freitag",
-   "titel": "Data Science Lab 2 S110: Donnerstagstermin (abgesagt)",
-   "datum": "2026-10-29",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "nachmittags · ILIAS-Kurs S110",
-   "kategorie": "Lehre",
-   "status": "offiziell",
-   "code": "S110",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
-   "quelle_text": "",
-   "info": "Der in den Verständnisfragen angekündigte Donnerstagstermin des 2. Data Science Lab in S110 entfällt. Das Lab findet wie jede Woche am Freitag statt.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-29-history-and-video-games-franzoesische-revolution-im-videospiel",
-   "titel": "„History and Video Games“: Vortrag zur Französischen Revolution im Videospiel (englisch)",
-   "datum": "2026-10-29",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "19:00 · ICFA (Institut culturel franco-allemand)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Zentrums für frankophone Welten (ZFW) vom 22.10.2026",
-   "info": "Englischsprachiger Vortrag darüber, wie Videospiele die Französische Revolution darstellen, am Beispiel von Assassin’s Creed Unity. Die Einladung nennt keine Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-29-new-horizons-lecture-indigene-philosophie-australiens",
-   "titel": "New Horizons Lecture „Country is Alive“: Vortrag zu indigener Philosophie Australiens (englisch)",
-   "datum": "2026-10-29",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "18:00 · Alte Aula (Münzgasse 30)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des College of Fellows vom 22.10.2026",
-   "info": "Englischsprachiger Vortrag des College of Fellows über indigene australische Philosophie, mit Fragerunde und anschließendem Empfang. Die Einladung nennt keine Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-30-belegung-freier-tcp-plaetze-per-mail-freiwillig",
-   "titel": "Belegung freier Plätze in TCP-Kursen per Mail: überfachliche Kurse für Schlüsselqualifikationen (freiwillig)",
-   "datum": "2026-10-29",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "bis 8 Tage vor Kursbeginn (erste Kurse ab 06.11.) · Mail an die TCP-Anmeldeverwaltung",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "bereich": "schluesselqualifikation",
-   "gruppe": "tcp",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/studienangebot/ueberfachliche-kompetenzen/transdisciplinary-course-program/bachelor-1/",
-   "quelle_text": "",
-   "info": "Nach der 2. Belegfrist sind in Kursen des Transdisciplinary Course Program noch Plätze frei (Liste auf der TCP-Seite). Anmeldung per Mail an die TCP-Anmeldeverwaltung bis 8 Tage vor Kursbeginn.",
    "geprueft": ""
   },
   {
