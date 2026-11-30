@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "erstellt": "2026-11-30T11:37:38Z",
+ "erstellt": "2026-11-30T14:38:43Z",
  "dateien": {
   "termine.json": {
-   "sha256": "3f588807a1302dc099b72d7bdfabc8837b4db3e251c8e831600d5d2308f6c847",
-   "groesse": 130315
+   "sha256": "d15395bb4e13be4532ab6e3fbfcdaecddc0d740519207445795c562ce3069abc",
+   "groesse": 130339
   },
   "semester.json": {
    "sha256": "bdcb93508d57b713b254ec69b1822548d33e95edfafecfb5c070d8e8e2153d09",
@@ -27,12 +27,12 @@
    "groesse": 26445
   },
   "literatur.json": {
-   "sha256": "20a0965c3baa68a68e4b1b67f8508dfaa8d744548e3c78feabe1031d4c0f987c",
-   "groesse": 15953
+   "sha256": "3943e2df934dc44e938f83b6d3c3e2a4b256e4dcdd3e074a0dec74b9cf5e52af",
+   "groesse": 16168
   },
   "unterlagen.json": {
-   "sha256": "c3292cfa8b180fa6f167dda10096305c3aee0b2731d03dcee02717e86b09d04c",
-   "groesse": 33890
+   "sha256": "11444672f6e3cd39335fc60247c71cbbf7d8a14a3d2a1b48218f067abd5d81e5",
+   "groesse": 34083
   },
   "quellen.json": {
    "sha256": "11481667017820916f958ed21f72b4698a52f8ced1068cfadd67f81092a17010",
