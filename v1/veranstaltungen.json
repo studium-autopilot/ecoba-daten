@@ -1054,32 +1054,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b321-vorlesung-75199-1-20261030-1000",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "International Marketing",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "10:00",
-   "bis": "13:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-10-30",
-    "bis": "2026-10-30"
-   },
-   "raum": "",
-   "bemerkung": "Kick-off, online",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=75199&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b321-vorlesung-75199-1-20261113-1000",
    "code": "B321",
    "art": "Vorlesung",
@@ -1477,26 +1451,6 @@
     "bis": "2027-01-28"
    },
    "raum": "Seminarraum E 03 (WiWi Sem Mohl)",
-   "bemerkung": "Vorlesung",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44149&periodId=237"
-  },
-  {
-   "id": "ws-2026-27-b350-vorlesung-1-20261030-0830",
-   "code": "B350",
-   "art": "Vorlesung",
-   "titel": "Grundlagen der Besteuerung",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "08:30",
-   "bis": "12:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-10-30",
-    "bis": "2026-10-30"
-   },
-   "raum": "Fakultätssitzungsraum (WiWi Naukler)",
    "bemerkung": "Vorlesung",
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44149&periodId=237"

@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-29"
+   "geprueft": "2026-11-30"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -196,23 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-11-29"
-  },
-  {
-   "id": "2026-10-14-uebungsgruppen-anmeldung-e101-vwl-ilias",
-   "titel": "Übungsgruppen-Anmeldung E101 VWL (ILIAS)",
-   "datum": "2026-10-14",
-   "bis": "2026-10-30",
-   "uhrzeit": "",
-   "ort": "ab 15:00 · bis 30.10. 15:00 · ILIAS-Kurs E101 → Übungen → Übungsgruppen, first come, first served",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "E101",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5736099",
-   "quelle_text": "",
-   "info": "Anmeldung zu den sieben Übungsgruppen im Modul E101 Einführung in die VWL, Vergabe nach Eingang. Im ILIAS-Kurs E101 unter Übungen eintragen, nicht über Alma.",
-   "geprueft": ""
+   "geprueft": "2026-11-30"
   },
   {
    "id": "2026-10-27-athene-mentoring-anmeldung-freiwillig",
@@ -229,23 +213,6 @@
    "quelle_url": "",
    "quelle_text": "Rundmail des Team Equity (Athene Mentoring) vom 27.10.2026",
    "info": "Mentoring-Programm des Team Equity für Frauen vom Bachelorstudium bis zur Professur, betreut von der nächsthöheren Qualifikationsstufe. Anmeldung mit dem Anmeldebogen des Team Equity.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-30-internationales-sprachencafe-in-der-ub",
-   "titel": "Internationales Sprachencafé in der UB",
-   "datum": "2026-10-30",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:00–15:30 · Universitätsbibliothek, Foyer (Eingangsbereich links)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fremdsprachen",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/sprachen-kurskonzepte/sprachencafes/",
-   "quelle_text": "",
-   "info": "Offenes Sprachencafé der Abteilung Deutsch als Fremdsprache und des Fremdsprachenzentrums mit Gesprächsgruppen in mehreren Sprachen. Teilnahme ohne Anmeldung, kostenlos.",
    "geprueft": ""
   },
   {
@@ -2158,6 +2125,23 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
    "quelle_text": "",
    "info": "Offener Spaziergang von Studierenden für Studierende zum Kennenlernen und Reden, auf Wunsch auch vertraulich mit studentischen Ansprechpersonen. Teilnahme ohne Anmeldung.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-14-fachschaftssitzung",
+   "titel": "Fachschaftssitzung",
+   "datum": "2026-12-14",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "ab 20:15 · Mohlstraße 36, Raum E02",
+   "kategorie": "Fachschaft",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fachschaft",
+   "thema": "engagement",
+   "quelle_url": "https://www.ffwtuebingen.de/",
+   "quelle_text": "",
+   "info": "Wöchentliche offene Sitzung der Fachschaft Wirtschaftswissenschaft. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {
