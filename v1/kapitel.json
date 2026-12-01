@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-11-26",
+ "stand": "2026-12-01",
  "module": [
   {
    "code": "B110",
@@ -165,8 +165,8 @@
   {
    "code": "E101",
    "semester": "WS 2026/27",
-   "quelle": "CORE „Die Wirtschaft“; Folien 01 (1.1–1.9, 2.2), 02–03 (Einheit 2), 04–05 (Einheit 3), 06 (4.1–4.12); Rest vorläufig",
-   "stand": "2026-11-25",
+   "quelle": "CORE „Die Wirtschaft“; Folien 01–07 nennen Einheiten aus 1–4 und 7; Rest vorläufig",
+   "stand": "2026-12-01",
    "vorlaeufig": true,
    "kapitel": [
     {
@@ -485,6 +485,7 @@
     {
      "nr": "7",
      "titel": "Das Unternehmen und seine Kundschaft",
+     "folien": 7,
      "url": "https://books.core-econ.org/the-economy-v1/book/de/text/07.html",
      "teile": [
       {
@@ -526,14 +527,6 @@
       {
        "nr": "7.10",
        "titel": "Preisbildung, Wettbewerb und Marktmacht"
-      },
-      {
-       "nr": "7.11",
-       "titel": "Produktauswahl, -innovation und -werbung"
-      },
-      {
-       "nr": "7.12",
-       "titel": "Preise, Kosten und Marktversagen"
       }
      ]
     },

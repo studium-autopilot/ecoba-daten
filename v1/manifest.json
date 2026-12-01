@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "erstellt": "2026-12-01T11:38:14Z",
+ "erstellt": "2026-12-01T13:43:16Z",
  "dateien": {
   "termine.json": {
    "sha256": "a62581fafbce6d9d0617c66eb0f259473c153126b9ed5bd889805c410c909930",
@@ -23,16 +23,16 @@
    "groesse": 87274
   },
   "kapitel.json": {
-   "sha256": "4452ee1c5b235bf086e1692e140a4dd9d64a22e39c799605442412f3f3a16c44",
-   "groesse": 26445
+   "sha256": "f2c64b41db720f11e50ea14607064ee33f286e57f6494dd8e08bdca3f17c4f43",
+   "groesse": 26239
   },
   "literatur.json": {
-   "sha256": "3943e2df934dc44e938f83b6d3c3e2a4b256e4dcdd3e074a0dec74b9cf5e52af",
-   "groesse": 16168
+   "sha256": "f733b4e66f15da42ef4036c7d14a22dc16a0fc781fda86d80d67ee75aad8fa20",
+   "groesse": 16403
   },
   "unterlagen.json": {
-   "sha256": "2c7064118121a3aa6ca41f97de40bfefd84899a61f8bfead56e024cc394b4a2a",
-   "groesse": 35212
+   "sha256": "ac2ce607310d6ec89a5e7cf91234c4f66ab19ce049c20f9e0a99375f0bca4752",
+   "groesse": 35398
   },
   "quellen.json": {
    "sha256": "73864948c4045ccff141b1f366bcd829f6219ada31f1a1d07ea07fb2bb52802f",

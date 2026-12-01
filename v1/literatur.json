@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "module": [
   {
    "code": "B110",
@@ -134,7 +134,7 @@
   {
    "code": "E101",
    "semester": "WS 2026/27",
-   "stand": "2026-11-30",
+   "stand": "2026-12-01",
    "quelle": "E101 Folien 01, S. 3; ILIAS-Kurs E101, Wichtige Informationen",
    "hinweis": "Das Lehrbuch begleitet die Vorlesung. Für die Klausur zählt der gesamte Stoff aus Vorlesungs- und Übungsunterlagen, dazu die Buchkapitel, auf die diese verweisen (so der ILIAS-Kurs unter Wichtige Informationen).",
    "beleg": {
@@ -342,6 +342,17 @@
      },
      "stellen": {
       "core": "7.2–7.7; optional Leibniz 7.3.1, 7.4.1, 7.5.1, 7.6.1"
+     }
+    },
+    {
+     "zu": "Vorlesung 07",
+     "beleg": {
+      "art": "Folien",
+      "nummer": 7,
+      "seite": 4
+     },
+     "stellen": {
+      "core": "Einheiten 7.1, 7.3–7.5, 7.7–7.9; Verweise auf 5.2, 6.4–6.5, 7.10"
      }
     }
    ]
