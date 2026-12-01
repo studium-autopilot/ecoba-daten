@@ -1958,6 +1958,23 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-08-infoveranstaltung-abbrechen-oder-durchstarten-studienberatung",
+   "titel": "Infoveranstaltung „Abbrechen oder durchstarten?“: Zweifel am Studium (Reihe Studieren mit Plan der Studienberatung)",
+   "datum": "2026-12-08",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "16:15–17:30 · Raum 236, Neue Aula (Geschwister-Scholl-Platz)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "studienberatung",
+   "thema": "kurse",
+   "quelle_url": "https://uni-tuebingen.de/de/12535",
+   "quelle_text": "",
+   "info": "Infoveranstaltung der Zentralen Studienberatung und der Bundesagentur für Arbeit zu Wegen bei Zweifeln am Studium, Abbruch oder Wechsel. Teilnahme ohne Anmeldung.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-08-workshop-ai-in-consulting-von-exceed-und-kpmg",
    "titel": "Workshop „AI in Consulting“ von exceed und KPMG",
    "datum": "2026-12-08",
@@ -2057,6 +2074,23 @@
    "quelle_url": "",
    "quelle_text": "Rundmail Career Service vom 14.10.2026",
    "info": "Kostenfreies Online-Webinar des Career Service zum Netzwerken für den Berufseinstieg. Anmeldung per Online-Formular.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-10-online-vortrag-crashkurs-fachwechsel-studienberatung",
+   "titel": "Online-Vortrag „Crashkurs Fachwechsel“: Studienfach wechseln (Reihe Studieren mit Plan der Studienberatung)",
+   "datum": "2026-12-10",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "12:15–13:00 · online",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "studienberatung",
+   "thema": "kurse",
+   "quelle_url": "https://uni-tuebingen.de/studium/beratung-und-info/zentrale-studienberatung/angebote-fuer-studierende/studieren-mit-plan/crashkurs-fachwechsel/",
+   "quelle_text": "",
+   "info": "Online-Vortrag der Zentralen Studienberatung zu Ablauf und Fristen eines Fachwechsels, danach Telefonsprechstunde für Rückfragen. Zugangsdaten folgen auf der Veranstaltungsseite.",
    "geprueft": ""
   },
   {

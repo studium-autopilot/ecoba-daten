@@ -1061,6 +1061,13 @@
    "titel": "R-Code zu Aufgabe 5"
   },
   {
+   "sha256": "f70581aabefb84bfca0bfc92bd73f158d0d23b607df2a896f340e508def80459",
+   "code": "S110",
+   "art": "Lösung",
+   "nummer": 7,
+   "titel": "R-Code zu Aufgabe 2"
+  },
+  {
    "sha256": "a36a8b27760b22f9617c3a84d2ea51b03e1ae57156e1481397cdfaff637ade5f",
    "code": "S110",
    "art": "Sonstiges",
@@ -1071,6 +1078,13 @@
    "code": "S110",
    "art": "Sonstiges",
    "titel": "R-Code der 4. Vorlesung Histogramm und Kerndichten"
+  },
+  {
+   "sha256": "74c77faa9315a21c49980283c6536bee6520cd185547b1df3063a8de0ac2c42b",
+   "code": "S110",
+   "art": "Tutorium",
+   "nummer": 7,
+   "titel": "Daten Notenpunkte zweier Tutorien"
   },
   {
    "sha256": "a0fbf4e9bc0c9b408a87b3523f8175b0b5a912d138dac15ab0e93e63722ceb52",
@@ -1162,6 +1176,20 @@
    "art": "Übung",
    "nummer": 6,
    "titel": "Wachstumsraten und geometrisches Mittel mit Platz zum Rechnen"
+  },
+  {
+   "sha256": "a9c9d5fb09578c76116055c192da65abe42c4c26cc1fcf214593ed5a1410eaf3",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 7,
+   "titel": "Analyse von Daten"
+  },
+  {
+   "sha256": "b9edf0114416d2b85973bd5dac44bc149953abe282be96f32632e6079b3e2dd0",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 7,
+   "titel": "Analyse von Daten mit Platz zum Rechnen"
   },
   {
    "sha256": "a866901215cfb676f17f6692cad482d5a53f1291c80e208ae0ba1a845644e98e",
