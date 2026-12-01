@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "erstellt": "2026-12-01T15:38:38Z",
+ "erstellt": "2026-12-01T16:42:23Z",
  "dateien": {
   "termine.json": {
    "sha256": "a62581fafbce6d9d0617c66eb0f259473c153126b9ed5bd889805c410c909930",
@@ -39,14 +39,14 @@
    "groesse": 9950
   }
  },
- "plugin_aktuell": "0.8.6",
+ "plugin_aktuell": "0.8.7",
  "hinweis": "",
  "pause": false,
  "release": {
-  "version": "0.8.6",
-  "url_basis": "https://raw.githubusercontent.com/studium-autopilot/ecoba/v0.8.6/",
-  "sha256": "ba666542fa99b56979c69c9070db8149ba5dd5413497fae79fd377cdc9d06b69",
-  "notiz": "Studium Autopilot gibt es jetzt als App für iPhone und iPad, für alle Wirtschafts-Studiengänge. In der App tippst du auf Von Obsidian umsteigen und richtest nichts neu ein."
+  "version": "0.8.7",
+  "url_basis": "https://raw.githubusercontent.com/studium-autopilot/ecoba/v0.8.7/",
+  "sha256": "24b669888b16211f7d8ea7ad3325169d7ebe2a0d5425409046858b278e5ea03c",
+  "notiz": "Studium Autopilot gibt es jetzt als App für iPhone, iPad und Mac, für alle Wirtschafts-Studiengänge, bald auch für Windows und Android. In der App tippst du auf Von Obsidian umsteigen."
  },
  "abdeckung": {
   "stand": "2026-12-01",
