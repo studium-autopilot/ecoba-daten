@@ -100,7 +100,7 @@
    "titel": "Grundlagen"
   },
   {
-   "sha256": "bbea128367347c69753e6caa79ee92258a4a7410bdc35dbdc5cce4f999b715ca",
+   "sha256": "c678a8f84726b2e9803a2d875c38735a7afbb5e7aebe27b8d77a99107902e53e",
    "code": "B110",
    "art": "Lösung",
    "nummer": 2,
@@ -188,6 +188,13 @@
    "art": "Übung",
    "nummer": 2,
    "titel": "Unternehmerisch-strategische Perspektive"
+  },
+  {
+   "sha256": "a035ca5d15c07af374542b764373d0d3134bf77d60d1183728560d05d22348b2",
+   "code": "B110",
+   "art": "Übung",
+   "nummer": 3,
+   "titel": "Finanzielle Perspektive"
   },
   {
    "sha256": "909260ce9caf98c7030ff22f43e797f67a0d78860330bb517c3216d011a97141",
