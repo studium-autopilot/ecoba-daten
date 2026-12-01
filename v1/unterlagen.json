@@ -336,6 +336,13 @@
    "titel": "Vorlage Aufgabe 20 Bilanz T-Konten und GuV"
   },
   {
+   "sha256": "ca8a21149a94c7c5f28ca48ef891675f9c1a38ee51f0fa8cf84cb356bb340c39",
+   "code": "B180",
+   "art": "Tutorium",
+   "nummer": 7,
+   "titel": "Jahresabschluss nach HGB und IFRS"
+  },
+  {
    "sha256": "c888e344b60b2982fc0930d9a75de62822f8a65dbc3d2c16ee7e84948c0ace25",
    "code": "B180",
    "art": "Tutorium",
