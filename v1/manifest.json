@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "erstellt": "2026-12-02T05:40:52Z",
+ "erstellt": "2026-12-02T12:37:58Z",
  "dateien": {
   "termine.json": {
-   "sha256": "a4b0f51baf4ca974a0932ff9d2b5203094c69574f0d616273e4b766622286882",
-   "groesse": 132665
+   "sha256": "182162acd1116c6ca60588a4c33942526f33307b62ab258bc008b2edefee89b4",
+   "groesse": 134146
   },
   "semester.json": {
    "sha256": "bdcb93508d57b713b254ec69b1822548d33e95edfafecfb5c070d8e8e2153d09",
