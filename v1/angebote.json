@@ -1,40 +1,16 @@
 {
  "schema": 1,
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "angebote": [
   {
-   "id": "sport-24e95ba0ec",
+   "id": "sport-9fc5c8b2fb",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Mental Health Days 2026 (23.11.–02.12.2026)",
-   "datum": "2026-12-01",
+   "datum": "2026-12-02",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/newsfullview-aktuelles/article/mental-health-days-2026/",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
-  },
-  {
-   "id": "vortrag-136284",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Natur wertschätzen – Von und mit tansanischen Kleinbäuerinnen und -bauern lernen",
-   "datum": "2026-12-01",
-   "von": "18:15",
-   "ort": "Hörsaal 21, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/natur-wertschaetzen-von-und-mit-tansanischen-kleinbaeuerinnen-und-bauern-lernen/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
-  {
-   "id": "vortrag-136317",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Rechtsextremismus, Ethnisierung, Religion",
-   "datum": "2026-12-01",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/rechtsextremismus-ethnisierung-religion/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
   },
   {
    "id": "ub-052074a45d",
@@ -788,6 +764,30 @@
    "von": "18:15",
    "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/conspirituality-and-beyond-esoterik-alternative-religion-und-rechtsextremismus-online/",
+   "gruppe": "studium-generale",
+   "thema": "engagement"
+  },
+  {
+   "id": "ub-7d0c99ccc9",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-01-27",
+   "von": "14:00",
+   "bis": "16:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "vortrag-136401",
+   "kategorie": "vortrag",
+   "reihe": "Studium Generale",
+   "titel": "Auschwitz / Oświęcim",
+   "datum": "2027-01-27",
+   "von": "18:15",
+   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
+   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/auschwitz-oswiecim/",
    "gruppe": "studium-generale",
    "thema": "engagement"
   }
