@@ -1778,6 +1778,22 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-04-ausfall-s110-datenanalyse-kein-data-science-lab",
+   "titel": "Ausfall S110 Datenanalyse: kein Data Science Lab",
+   "datum": "2026-12-04",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:15–15:45 · online (Zoom)",
+   "kategorie": "Lehre",
+   "status": "offiziell",
+   "code": "S110",
+   "thema": "pflicht",
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
+   "quelle_text": "",
+   "info": "Das wöchentliche Data Science Lab zur Explorativen Datenanalyse entfällt diese Woche. In der Folgewoche geht es mit den Labs weiter.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-04-career-service-workshop-orientierungsstrategien-fuer-berufliche-entsc",
    "titel": "Career-Service-Workshop: Orientierungsstrategien für berufliche Entscheidungen",
    "datum": "2026-12-04",
