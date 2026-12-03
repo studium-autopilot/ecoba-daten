@@ -2294,6 +2294,22 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-22-ausfall-b180-jahresabschluss-vorlesung-nur-als-aufzeichnung",
+   "titel": "Ausfall B180 Jahresabschluss: Vorlesung nur als Aufzeichnung",
+   "datum": "2026-12-22",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:15–15:45 · Hörsaal 25, Kupferbau (Hölderlinstraße 5)",
+   "kategorie": "Lehre",
+   "status": "offiziell",
+   "code": "B180",
+   "thema": "pflicht",
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701677",
+   "quelle_text": "",
+   "info": "Die letzte Vorlesung Jahresabschluss vor der Weihnachtspause findet nicht im Hörsaal statt; der Lehrstuhl zeichnet sie auf und stellt sie im ILIAS-Kurs bereit.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-23-weihnachtspause",
    "titel": "Weihnachtspause",
    "datum": "2026-12-23",
