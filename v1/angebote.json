@@ -1,41 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "angebote": [
-  {
-   "id": "sport-9fc5c8b2fb",
-   "kategorie": "sport",
-   "reihe": "Hochschulsport",
-   "titel": "Mental Health Days 2026 (23.11.–02.12.2026)",
-   "datum": "2026-12-02",
-   "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/newsfullview-aktuelles/article/mental-health-days-2026/",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit"
-  },
-  {
-   "id": "ub-052074a45d",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-02",
-   "von": "14:00",
-   "bis": "16:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "vortrag-136386",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Narva (englisch)",
-   "datum": "2026-12-02",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/narva/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "ub-f349e6f387",
    "kategorie": "ub",
@@ -788,6 +754,30 @@
    "von": "18:15",
    "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/auschwitz-oswiecim/",
+   "gruppe": "studium-generale",
+   "thema": "engagement"
+  },
+  {
+   "id": "ub-3fe1cff2a2",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-01-28",
+   "von": "13:00",
+   "bis": "15:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "vortrag-136446",
+   "kategorie": "vortrag",
+   "reihe": "Studium Generale",
+   "titel": "Tübingen „for future“! Sozialökologische Stadtentwicklung und kooperative Planungskultur?",
+   "datum": "2027-01-28",
+   "von": "18:15",
+   "ort": "Alte Aula, Münzgasse 30",
+   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/tuebingen-for-future-sozialoekologische-stadtentwicklung-und-kooperative-planungskultur/",
    "gruppe": "studium-generale",
    "thema": "engagement"
   }
