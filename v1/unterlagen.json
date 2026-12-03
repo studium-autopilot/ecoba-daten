@@ -709,6 +709,13 @@
    "titel": "Differentiation mit Anmerkungen"
   },
   {
+   "sha256": "8dd2d1f2659c88b94a36d01d11d6386277f014a0e135b9c4a5f4fdfc541cb475",
+   "code": "S100",
+   "art": "Folien",
+   "nummer": 2,
+   "titel": "Differentiation mit Anmerkungen WS 2025/26"
+  },
+  {
    "sha256": "d251604435b7a16370ac7e422d01e6d1d90cafb585fe9034c125f1043ac69c11",
    "code": "S100",
    "art": "Folien",
@@ -728,6 +735,13 @@
    "art": "Folien",
    "nummer": 3,
    "titel": "Optimierung einer Variablen"
+  },
+  {
+   "sha256": "a3570b15828fa60c77ee85b2b827a48e6887ac63673453f80d2a44400ad6ded8",
+   "code": "S100",
+   "art": "Folien",
+   "nummer": 3,
+   "titel": "Optimierung einer Variablen mit Anmerkungen WS 2025/26"
   },
   {
    "sha256": "96a6923816d7aa3286725de8aebef5a2013ee9112efcaf3ecdd227faa0812b0c",
