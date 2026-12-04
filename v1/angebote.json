@@ -1,45 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "angebote": [
-  {
-   "id": "ub-f349e6f387",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-03",
-   "von": "13:00",
-   "bis": "15:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "ub-5c47d2c190",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "Zotero (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-03",
-   "von": "14:00",
-   "bis": "16:00",
-   "ort": "online",
-   "online": true,
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "vortrag-136431",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Warum lässt es so viele kalt, wenn es immer wärmer wird? Erich Fromms Erkenntnisse über kontraproduktive Strebungen",
-   "datum": "2026-12-03",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/warum-laesst-es-so-viele-kalt-wenn-es-immer-waermer-wird-erich-fromms-erkenntnisse-ueber-kontraproduktive-strebungen/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "welcome-f381adf880",
    "kategorie": "welcome",
@@ -780,6 +742,46 @@
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/tuebingen-for-future-sozialoekologische-stadtentwicklung-und-kooperative-planungskultur/",
    "gruppe": "studium-generale",
    "thema": "engagement"
+  },
+  {
+   "id": "ub-0b67efe488",
+   "kategorie": "ub",
+   "reihe": "ZOERR-Einführungen und Open Educational Resources (OER)",
+   "titel": "ZOERR im Detail (nach Anmeldung)",
+   "datum": "2027-01-29",
+   "von": "10:00",
+   "bis": "11:30",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-7ebdf92eda",
+   "kategorie": "ub",
+   "reihe": "Anwendungen für wissenschaftliches Arbeiten und Publizieren:",
+   "titel": "Einführung in Jupyter Notebooks (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-01-29",
+   "von": "10:00",
+   "bis": "12:00",
+   "ort": "online",
+   "online": true,
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-dbcadac3f0",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "Zotero (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-01-29",
+   "von": "10:00",
+   "bis": "12:00",
+   "ort": "online",
+   "online": true,
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
   }
  ]
 }

@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-02"
+   "geprueft": "2026-12-04"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-02"
+   "geprueft": "2026-12-04"
   },
   {
    "id": "2026-10-27-athene-mentoring-anmeldung-freiwillig",
@@ -264,55 +264,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/studi-dinner/",
    "quelle_text": "",
    "info": "Hauptanmeldung für Zweierteams zum Studi-Dinner. Anmeldung über die Plattform spinfood, verlinkt auf der Seite des Hochschulsports; Abmeldung bis zum Ende dieses Zeitraums.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-02-tutorien-starten-b110-bwl",
-   "titel": "Tutorien starten: B110 BWL",
-   "datum": "2026-11-03",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Gruppe laut ILIAS-Anmeldung",
-   "kategorie": "Lehre",
-   "status": "offiziell",
-   "code": "B110",
-   "thema": "pflicht",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44041&periodId=237",
-   "quelle_text": "",
-   "info": "Beginn der wöchentlichen B110-Tutorien in Parallelgruppen. Nur die eigene Gruppe besuchen; Teamlösungen bis 12:00 eineinhalb Tage vor dem Tutorium als PDF mit Deckblatt in ILIAS hochladen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-03-bewerbungsfrist-stipendium-der-dr-rolf-wagner-stiftung",
-   "titel": "Bewerbungsfrist Stipendium der Dr. Rolf-Wagner-Stiftung",
-   "datum": "2026-11-03",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Unterlagen als PDF per Mail an das Alumni-Referat des Fachbereichs",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "thema": "stipendien-ausland",
-   "quelle_url": "https://uni-tuebingen.de/de/17904#c369921",
-   "quelle_text": "",
-   "info": "Stipendium der Rolf-Wagner-Stiftung für Wiwi-Studierende im Hauptfach, 600 € je Semester für zwei Semester. Bewerbung als PDF per Mail an das Alumni-Referat des Fachbereichs.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-03-ub-kurs-recherche-schulung",
-   "titel": "UB-Kurs: Recherche-Schulung",
-   "datum": "2026-11-03",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "10:00–11:30 · online (Zoom) · Anmeldung über Alma",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "ub",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "quelle_text": "",
-   "info": "Schulung der Universitätsbibliothek zur Literatursuche mit Katalog, Datenbanken und Lieferdiensten, zählt als *-Kurs für den TCP-Punkt der UB. Anmeldung über Alma.",
    "geprueft": ""
   },
   {
@@ -2291,6 +2242,23 @@
    "quelle_url": "",
    "quelle_text": "Rundmail des Forschungszentrums für Wissenschaftskommunikation vom 19.11.2026",
    "info": "Öffentlicher Abendvortrag der Reihe „Rhetorik & Wissen“ über das Zusammenspiel von künstlicher Intelligenz und menschlicher Expertise. Die Einladung nennt für den Vortrag keine Anmeldung.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-18-internationales-sprachencafe-in-der-ub",
+   "titel": "Internationales Sprachencafé in der UB",
+   "datum": "2026-12-18",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–15:30 · Universitätsbibliothek (Wilhelmstraße 32), Foyer (Eingangsbereich links)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fremdsprachen",
+   "thema": "kurse",
+   "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/sprachen-kurskonzepte/sprachencafes/",
+   "quelle_text": "",
+   "info": "Offenes Sprachencafé der Abteilung Deutsch als Fremdsprache und des Fremdsprachenzentrums mit Gesprächsgruppen in mehreren Sprachen. Teilnahme ohne Anmeldung, kostenlos.",
    "geprueft": ""
   },
   {
