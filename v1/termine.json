@@ -1544,23 +1544,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-12-01-infoveranstaltung-auslandsstudium-usa-und-kanada",
-   "titel": "Infoveranstaltung Auslandsstudium: USA und Kanada",
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "12:00 (s.t.) · online (Zoom) · Anmeldung über das Formular des International Office",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "international-office",
-   "thema": "stipendien-ausland",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des International Office (Austauschprogramme) vom 01.10.2026",
-   "info": "Infoveranstaltung des International Office zu Austauschplätzen an Partneruniversitäten in den USA und in Kanada. Anmeldung über das Formular auf der Seite „Wege ins Ausland“.",
-   "geprueft": ""
-  },
-  {
    "id": "2026-12-01-online-vortrag-versicherungen-anmeldung-freiwillig",
    "titel": "Online-Vortrag Versicherungen: Anmeldung (freiwillig)",
    "datum": "2026-12-01",
@@ -1920,6 +1903,23 @@
    "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
    "quelle_text": "",
    "info": "Abgabe der Teamlösung zu Tutoriumsblatt III für einen Bonuspunkt, Frist der Donnerstag-Tutorien, um eine Woche verlängert. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-01-infoveranstaltung-auslandsstudium-usa-und-kanada",
+   "titel": "Infoveranstaltung Auslandsstudium: USA und Kanada",
+   "datum": "2026-12-08",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "12:00 · online (Zoom)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "international-office",
+   "thema": "stipendien-ausland",
+   "quelle_url": "https://uni-tuebingen.de/international/studieren-im-ausland/wege-ins-ausland/",
+   "quelle_text": "",
+   "info": "Infoveranstaltung des International Office zu Austauschplätzen an Partneruniversitäten in den USA und in Kanada. Anmeldung über das Formular auf der Seite „Wege ins Ausland“.",
    "geprueft": ""
   },
   {
@@ -2495,6 +2495,23 @@
    "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5728250",
    "quelle_text": "",
    "info": "Freiwilliger Online-Zwischentest in S100 (30 Min., unbenotet, bis zu 2 Bonuspunkte für die Klausur); Zugang über den ILIAS-Kurs S100 Zwischentests, Aufnahme auf Antrag.",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-18-infoveranstaltung-schwerpunktbereiche-im-bachelor",
+   "titel": "Infoveranstaltung: Schwerpunktbereiche im Bachelor",
+   "datum": "2027-01-18",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "16:00 · Hörsaal 25, Kupferbau (Hölderlinstraße 5)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fachbereich",
+   "thema": "pflicht",
+   "quelle_url": "",
+   "quelle_text": "wiwinews Band 98 (04.12.2026)",
+   "info": "Information der Studienfachberatung zu Aufbau, Inhalten und Wahlmöglichkeiten der Schwerpunktbereiche in den Bachelorstudiengängen.",
    "geprueft": ""
   },
   {

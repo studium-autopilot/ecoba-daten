@@ -420,6 +420,13 @@
    "titel": "ECONtribute: Gasdebatte im Rückblick"
   },
   {
+   "sha256": "8bcd8d149d192ccb1c16a0d397386d5e180e2b1114854b51865c528c9676df62",
+   "code": "E101",
+   "art": "Literatur",
+   "nummer": 5,
+   "titel": "Nordhaus (2015): Klimaclubs"
+  },
+  {
    "sha256": "fc8a1d1ab496134249840fda22754dc73eb5a968570d063967bc1713974e118d",
    "code": "E101",
    "art": "Lösung",
@@ -460,6 +467,13 @@
    "art": "Lösung",
    "nummer": 6,
    "titel": "Gender Pay Gap und Arbeitszeiten"
+  },
+  {
+   "sha256": "00dada41bf2f750da2634c8416347764ed7af9212883c6d9c49a1a72a8e70529",
+   "code": "E101",
+   "art": "Lösung",
+   "nummer": 7,
+   "titel": "Soziale Interaktion und Spieltheorie"
   },
   {
    "sha256": "7d27a6e822c2835e9e596f01e1e9a8e904ef94b02507310e859b46e635ac5ba9",
@@ -517,7 +531,7 @@
    "titel": "Soziale Interaktion und Spieltheorie"
   },
   {
-   "sha256": "5c2689dd82b61565b904a3b78f987f85a0593b9a45de3cdfce0e15763f02ea91",
+   "sha256": "886042ad95b4f4af5d5ee2f4afba603c34c4eb51dd6aaa8770157ce1c7cd46f1",
    "code": "E101",
    "art": "Übung",
    "nummer": 8,
