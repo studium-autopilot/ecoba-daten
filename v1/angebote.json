@@ -3,39 +3,6 @@
  "stand": "2026-12-04",
  "angebote": [
   {
-   "id": "welcome-f381adf880",
-   "kategorie": "welcome",
-   "reihe": "Welcome Center (internationale Promovierende und Postdocs)",
-   "titel": "International Christmas Coffee",
-   "datum": "2026-12-04",
-   "url": "https://uni-tuebingen.de/international/welcome-center/veranstaltungen-freizeit/international-christmas-coffee/",
-   "thema": "freizeit"
-  },
-  {
-   "id": "ub-8d852ff88a",
-   "kategorie": "ub",
-   "reihe": "KI und Open Educational Resources",
-   "titel": "KI, OER und Prompt Design (nach Anmeldung)",
-   "datum": "2026-12-04",
-   "von": "10:00",
-   "bis": "11:30",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "ub-99539a5d6c",
-   "kategorie": "ub",
-   "reihe": "Workshops in English",
-   "titel": "Literature Research With AI (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-04",
-   "von": "10:00",
-   "bis": "12:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
    "id": "welcome-7c39b1a24a",
    "kategorie": "welcome",
    "reihe": "Welcome Center (internationale Promovierende und Postdocs)",
