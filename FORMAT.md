@@ -178,7 +178,10 @@ nennt), `code` das Modul, `gruppe` `pruefungsamt`, `thema` `pflicht`, `quelle_ur
 verlinkt. Nennt der Plan für die Prüfung einen eigenen Anmeldezeitraum, der keinem der allgemeinen Prüfungsanmeldezeiträume des
 Semesters gleicht, kommt er als eigener Termin: `kategorie` `Frist`, `titel` „Prüfungsanmeldung <Code> <Titel laut Plan>“ (beim
 Nachholtermin dazu „(Nachholtermin)“), `datum` = Beginn, `bis` = Ende, `ort` „Alma“; auch wenn er schon vorbei ist, solange
-seine Prüfung veröffentlicht ist. Die id ist `pruefungsplan-<Semester>-<Nummer laut Plan>-ht|nt` (der Zeitraum: dazu
+seine Prüfung veröffentlicht ist. Hat ein Modul im selben Semester und Termin mehrere Prüfungen (zwei Kurse eines Moduls) und
+eine davon einen eigenen Zeitraum, kommt für jede ihr Zeitraum als Termin, auch der allgemeine: Ein Leser, der den Zeitraum
+einer Prüfung über ihr Modul sucht, fände sonst den der anderen. Prüfungen kommen wie jeder Termin bis 30 Tage nach ihrem Tag.
+Die id ist `pruefungsplan-<Semester>-<Nummer laut Plan>-ht|nt` (der Zeitraum: dazu
 `-anmeldung`) und bleibt, wenn sich der Tag ändert. Eine Nummer, die kein Modul eines Katalogs ist oder deren Titel nicht zum
 Modul passt, kommt nicht; eine Nummer, die Alma als Veranstaltung eines Moduls führt (B321B zu B321), kommt mit dem Code des
 Moduls. Für die eigenen Module des Autors kann statt dessen ein gepflegter Termin „Klausur <Code> …“ stehen; dann kommt der
