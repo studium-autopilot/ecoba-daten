@@ -170,6 +170,20 @@ Universitätsbibliothek: `code`, `gruppe` und `thema` wie bei diesem Termin, `ti
 er keinen Code hat. Nennt die Seite Termine, endet die Frist spätestens am letzten: Die UB nennt einen Zeitraum für das ganze
 Semester, ihr Kurs ist früher vorbei.
 
+**Erzeugte Prüfungstermine** (seit 05.12.2026): Jede Prüfung der Prüfungspläne des Prüfungsamts für den Fachbereich
+Wirtschaftswissenschaft (Pflicht- und Profilbildungsmodule; Bachelor und Master mit Organisation über das Prüfungsamt oder über
+die Lehrstühle), deren Modul ein Studiengang der App führt, kommt als Termin: `kategorie` `Prüfung`, ein Tag, `titel` „Prüfung
+<Code> <Titel laut Plan>“, beim Nachholtermin dazu „(Nachholtermin)“, `ort` die Uhrzeit (und ein Raum, wenn der Plan einen
+nennt), `code` das Modul, `gruppe` `pruefungsamt`, `thema` `pflicht`, `quelle_url` die Seite des Prüfungsamts, die den Plan
+verlinkt. Nennt der Plan für die Prüfung einen eigenen Anmeldezeitraum, der keinem der allgemeinen Prüfungsanmeldezeiträume des
+Semesters gleicht, kommt er als eigener Termin: `kategorie` `Frist`, `titel` „Prüfungsanmeldung <Code> <Titel laut Plan>“ (beim
+Nachholtermin dazu „(Nachholtermin)“), `datum` = Beginn, `bis` = Ende, `ort` „Alma“; auch wenn er schon vorbei ist, solange
+seine Prüfung veröffentlicht ist. Die id ist `pruefungsplan-<Semester>-<Nummer laut Plan>-ht|nt` (der Zeitraum: dazu
+`-anmeldung`) und bleibt, wenn sich der Tag ändert. Eine Nummer, die kein Modul eines Katalogs ist oder deren Titel nicht zum
+Modul passt, kommt nicht; eine Nummer, die Alma als Veranstaltung eines Moduls führt (B321B zu B321), kommt mit dem Code des
+Moduls. Für die eigenen Module des Autors kann statt dessen ein gepflegter Termin „Klausur <Code> …“ stehen; dann kommt der
+erzeugte nicht.
+
 **Fristen je Parallelgruppe** (`fuer`, seit 23.11.2026): Liegt eine Frist je nach Wochentag der Übung oder des Tutoriums an einem anderen Tag (Merkblatt eines
 Lehrstuhls: Abgabe „eineinhalb Tage vor dem jeweiligen Tutorium bis 12:00“, also Dienstag-Tutorien bis Sonntag, Mittwoch-Tutorien
 bis Montag), kommt für jeden Wochentag, an dem das Modul in `veranstaltungen.json` Gruppen dieser Art hat, ein eigener Termin, und
@@ -732,7 +746,10 @@ Parallelgruppe, Rhythmus, Wochentag, Zeit, Zeitraum, Ausfalltermine, Raum, Raum-
 nur zur eigenen Gruppe des Autors; einen eigenen Termin „Raumwechsel“ gibt es dafür nicht mehr. Seit 24.10.2026 kommen
 regelmäßige Lehrveranstaltungen dazu, die Alma nicht kennt (z. B. das Data Science Lab in S110, nur im ILIAS-Kurs), wenn die
 Kursseite oder eine Ankündigung an alle Teilnehmenden Tag und Zeit nennt; `quelle_url` ist dann die Kursseite. **Keine
-Namen und kein Freitext:** Verantwortliche, Durchführende, Vertretungen, Bemerkungen und Teilnehmerzahlen werden nie gespeichert.
+Namen:** Verantwortliche, Durchführende, Vertretungen und Teilnehmerzahlen werden nie gespeichert. Der einzige Freitext ist seit
+28.11.2026 die Bemerkung einer Terminzeile (`bemerkung`), so wie Alma sie öffentlich zeigt, gekürzt: ohne Query und Fragment eines
+Links, nichts ab einem Hinweis auf geheime Angaben; nennt sie einen Namen von derselben Seite, eine Mailadresse oder Telefonnummer, fällt sie
+weg.
 
 ```json
 {
@@ -791,6 +808,7 @@ Ein Eintrag ist eine **Termin-Serie** (eine Zeile der Alma-Terminliste), nicht e
 | `aenderungen` | nein | Liste (höchstens 100) von `{ "datum", "raum"?, "von"?, "bis"?, "zusatz"? }`, nur heute und künftig: an diesem Datum anderer Raum und/oder andere Zeit (`von` und `bis` nur zusammen, Regeln wie oben). `zusatz: true` = zusätzlicher Termin außerhalb des Rhythmus (mit Zeit und Raum). Datum höchstens 31 Tage außerhalb von `zeitraum`. Ein Ausfall steht in `ausfall`, nie hier. Unbekannte Schlüssel werden ignoriert. |
 | `inoffiziell` | nein | seit 17.11.2026: Liste (1–50, aufsteigend nach Datum) unbestätigter Hinweise aus der Gruppe des Jahrgangs zu dieser Serie, je `{ "datum" \| "ab", "ausfall"?, "raum"?, "beginn"?, "ende"? }`. Genau eines von `datum` (nur dieser Termin der Serie, innerhalb von `zeitraum`) und `ab` (dieser Tag und alle späteren Termine bis zum Ende der Serie; ein `bis` gibt es nicht; höchstens 31 Tage vor `zeitraum.von`, nie nach `zeitraum.bis`), dazu mindestens eines von `ausfall` (genau `true`, dann ohne die anderen), `raum` (Regeln wie `raum`, so geschrieben wie der offizielle Raum, z. B. „Hörsaal 21 (Kupferbau)“, damit derselbe Raum erkennbar ist), `beginn` und `ende` (`HH:MM`, die **echte Uhrzeit ohne c.t.-Verschiebung**, auch bei `ct: true`: „ab 08:30“ ist `"beginn": "08:30"`; beide gesetzt: `beginn` vor `ende`). Für einen Termin gilt der späteste `ab`-Eintrag bis zu seinem Tag, darüber Feld für Feld der `datum`-Eintrag dieses Tages. Die Hinweise stehen nie in `raum`, `ausfall`, `aenderungen` oder `von`/`bis`: Wer das Feld nicht kennt, zeigt nur den offiziellen Stand. Was offiziell schon gilt (Ausfall in `ausfall`, derselbe Raum), steht nicht darin, und eine offizielle Angabe zum selben Termin geht vor. Leser zeigen jeden Hinweis mit Vermerk („Achtung, inoffiziell: Diese Info ist nicht offiziell bestätigt.“). Bestätigt eine offizielle Quelle einen Hinweis, steht er in den offiziellen Feldern und fällt hier weg; widerruft ihn die Gruppe oder widerspricht eine offizielle Quelle, fällt er ohne Ersatz weg. Ungültige Liste → ignoriert (der Eintrag bleibt). |
 | `belegfristen` | nein | seit 16.11.2026: Liste (1–10) von `{ "beginn", "ende" }`, die Belegfristen (Belegzeiträume) aus dem Feld „Zeitraum“ der Alma-Seite. Zeitpunkte `JJJJ-MM-TTTHH:MM` in Berliner Ortszeit wie alle Zeiten hier (ohne Uhrzeit in Alma: Beginn 00:00, Ende 23:59), `ende` nach `beginn`, höchstens 400 Tage; aufsteigend nach `beginn`, ohne Doppel. Nennt Alma bei einer Parallelgruppe eigene Fristen, tragen nur deren Serien diese; sonst trägt jede Serie die Fristen der Veranstaltung (bei Einzelterminen jede). Vergangene und künftige Fristen stehen mit darin; ob eine Frist offen ist, folgt aus `beginn` und `ende`, nicht aus einem Status. Almas interner Name der Frist bleibt weg, Zeiträume, die nach ihm keine Belegung sind (Abmeldung), ebenso. Fehlt das Feld, nennt Alma keine Frist. Ungültig → ignoriert (der Eintrag bleibt). Hat eine Veranstaltung keine Serie, stehen ihre Fristen, die noch nicht vorbei sind, als Termine in `termine.json` (seit 17.11.2026, siehe dort). |
+| `bemerkung` | nein | seit 28.11.2026: Almas Bemerkung dieser Zeile der Terminliste, reiner Text, 1–200 Zeichen nach dem Säubern (wie `info`; ein Link außerhalb von `uni-tuebingen.de` steht als sein Domainname da). Sie gilt für jedes Datum des Eintrags: was eine Sitzung ist („Übung“ an einem Termin einer Vorlesung, „Kick-off“), Prüfung oder Nachprüfung an diesem Tag, online oder vor Ort, ein Raum, wenn `raum` leer ist. Leser zeigen sie beim Termin, so wie sie dasteht; sie ändert keines der anderen Felder (`art`, `raum` und `ausfall` bleiben, wie Alma sie in ihren Spalten führt). Ungültig → ignoriert (der Eintrag bleibt). |
 | `semester` | ja | `WS JJJJ/JJ` oder `SS JJJJ` |
 | `quelle_url` | ja | die Alma-Detailseite der Veranstaltung, Regeln wie `quelle_url` bei Terminen |
 
