@@ -1211,26 +1211,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b350-vorlesung-1-20261105-1400",
-   "code": "B350",
-   "art": "Vorlesung",
-   "titel": "Grundlagen der Besteuerung",
-   "gruppe": "1",
-   "tag": "Do",
-   "von": "14:00",
-   "bis": "17:30",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-05",
-    "bis": "2026-11-05"
-   },
-   "raum": "Seminarraum E 03 (WiWi Sem Mohl)",
-   "bemerkung": "Übung",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44149&periodId=237"
-  },
-  {
    "id": "ws-2026-27-b350-vorlesung-1-20261112-1530",
    "code": "B350",
    "art": "Vorlesung",
