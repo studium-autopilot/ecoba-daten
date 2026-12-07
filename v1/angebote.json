@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-06",
+ "stand": "2026-12-07",
  "angebote": [
   {
    "id": "ub-ad1cb6901d",
@@ -740,6 +740,19 @@
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
+  },
+  {
+   "id": "vortrag-137490",
+   "kategorie": "vortrag",
+   "reihe": "Studium Generale",
+   "titel": "Ancestors from Cameroon at the University of Strasbourg: Translating perspectives in a North-South/South-North dialogue",
+   "datum": "2027-02-01",
+   "von": "18:15",
+   "ort": "Hörsaal 21, Kupferbau, Hölderlinstr. 5",
+   "online": true,
+   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/ancestors-from-cameroon-at-the-university-of-strasbourg-translating-perspectives-in-a-north-south-south-north-dialogue/",
+   "gruppe": "studium-generale",
+   "thema": "engagement"
   }
  ]
 }
