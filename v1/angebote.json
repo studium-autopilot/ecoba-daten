@@ -3,15 +3,6 @@
  "stand": "2026-12-06",
  "angebote": [
   {
-   "id": "welcome-7c39b1a24a",
-   "kategorie": "welcome",
-   "reihe": "Welcome Center (internationale Promovierende und Postdocs)",
-   "titel": "Wanderung rund um Beuren und Jungingen",
-   "datum": "2026-12-06",
-   "url": "https://uni-tuebingen.de/international/welcome-center/veranstaltungen-freizeit/wanderung-rund-um-beuren-and-jungingen/",
-   "thema": "freizeit"
-  },
-  {
    "id": "ub-ad1cb6901d",
    "kategorie": "ub",
    "reihe": "Veranstaltungen unserer Partneruniversitäten aus dem „Netzwerk Informations…",
