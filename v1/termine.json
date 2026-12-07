@@ -1771,6 +1771,23 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-08-mental-health-cafe-austausch-unter-studierenden",
+   "titel": "Mental Health Café: Austausch unter Studierenden",
+   "datum": "2026-12-08",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–16:00 · Kleiner Saal, Clubhaus (Wilhelmstraße 30)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
+   "quelle_text": "",
+   "info": "Offener Austausch unter Studierenden über mentale Gesundheit mit kurzem Themeninput; das studentische Erste-Hilfe-Team für psychische Gesundheit ist dabei. Teilnahme ohne Anmeldung.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-08-registrierungsaktion-zur-stammzellspende-mensa-morgenstelle",
    "titel": "Registrierungsaktion zur Stammzellspende: Mensa Morgenstelle",
    "datum": "2026-12-08",
@@ -2042,6 +2059,46 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-13-b110-bwl-abgabe-tutoriumsblatt-iv-tutorium-di",
+   "titel": "B110 BWL: Abgabe Tutoriumsblatt IV (Tutorium Di)",
+   "datum": "2026-12-13",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "bis 12:00 · ILIAS-Kurs B110",
+   "kategorie": "Frist",
+   "status": "geschätzt",
+   "code": "B110",
+   "thema": "pflicht",
+   "fuer": {
+    "art": "Tutorium",
+    "tag": "Di"
+   },
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
+   "quelle_text": "",
+   "info": "Abgabe der Teamlösung zu Tutoriumsblatt IV für einen Bonuspunkt, Frist der Dienstag-Tutorien. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-14-b110-bwl-abgabe-tutoriumsblatt-iv-tutorium-mi",
+   "titel": "B110 BWL: Abgabe Tutoriumsblatt IV (Tutorium Mi)",
+   "datum": "2026-12-14",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "bis 12:00 · ILIAS-Kurs B110",
+   "kategorie": "Frist",
+   "status": "geschätzt",
+   "code": "B110",
+   "thema": "pflicht",
+   "fuer": {
+    "art": "Tutorium",
+    "tag": "Mi"
+   },
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
+   "quelle_text": "",
+   "info": "Abgabe der Teamlösung zu Tutoriumsblatt IV für einen Bonuspunkt, Frist der Mittwoch-Tutorien. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-14-fachschaftssitzung",
    "titel": "Fachschaftssitzung",
    "datum": "2026-12-14",
@@ -2056,6 +2113,26 @@
    "quelle_url": "https://www.ffwtuebingen.de/",
    "quelle_text": "",
    "info": "Wöchentliche offene Sitzung der Fachschaft Wirtschaftswissenschaft. Teilnahme ohne Anmeldung.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-15-b110-bwl-abgabe-tutoriumsblatt-iv-tutorium-do",
+   "titel": "B110 BWL: Abgabe Tutoriumsblatt IV (Tutorium Do)",
+   "datum": "2026-12-15",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "bis 12:00 · ILIAS-Kurs B110",
+   "kategorie": "Frist",
+   "status": "geschätzt",
+   "code": "B110",
+   "thema": "pflicht",
+   "fuer": {
+    "art": "Tutorium",
+    "tag": "Do"
+   },
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
+   "quelle_text": "",
+   "info": "Abgabe der Teamlösung zu Tutoriumsblatt IV für einen Bonuspunkt, Frist der Donnerstag-Tutorien. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
    "geprueft": ""
   },
   {
@@ -2106,7 +2183,7 @@
    "thema": "engagement",
    "quelle_url": "",
    "quelle_text": "Rundmail des Forschungszentrums für Wissenschaftskommunikation vom 19.11.2026",
-   "info": "Öffentlicher Abendvortrag der Reihe „Rhetorik & Wissen“ über das Zusammenspiel von künstlicher Intelligenz und menschlicher Expertise. Die Einladung nennt für den Vortrag keine Anmeldung.",
+   "info": "Öffentlicher Abendvortrag der Reihe „Rhetorik & Wissen“ über das Zusammenspiel von künstlicher Intelligenz und menschlicher Expertise. Eintritt frei, Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {
@@ -2310,6 +2387,23 @@
    "quelle_url": "",
    "quelle_text": "Stiftung der Deutschen Wirtschaft: Seite „Bewerbung Studienstipendien“ (abgerufen 24.10.2026)",
    "info": "Studienstipendium der sdw für das Erststudium in Vollzeit: 300 € im Monat unabhängig vom Elterneinkommen, dazu ein Grundstipendium nach BAföG-Regeln. Auswahlgespräche im Herbst 2027.",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-12-mental-health-cafe-austausch-unter-studierenden",
+   "titel": "Mental Health Café: Austausch unter Studierenden",
+   "datum": "2027-01-12",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–16:00 · Kleiner Saal, Clubhaus (Wilhelmstraße 30)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
+   "quelle_text": "",
+   "info": "Offener Austausch unter Studierenden über mentale Gesundheit mit kurzem Themeninput; das studentische Erste-Hilfe-Team für psychische Gesundheit ist dabei. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {
@@ -2546,7 +2640,7 @@
    "thema": "kurse",
    "quelle_url": "https://uni-tuebingen.de/de/302649",
    "quelle_text": "",
-   "info": "Kostenloses zehnwöchiges Online-Programm mit interkulturellen Kursen auf Englisch und Buddy-Programm, je Kurs 4 ECTS. Anmeldung per Online-Formular des International Office.",
+   "info": "Kostenloses zehnwöchiges Online-Programm mit interkulturellen Kursen auf Englisch (je 4 ECTS) und Buddy-Programm (2 ECTS). Anmeldung per Online-Formular des International Office.",
    "geprueft": ""
   },
   {
@@ -2788,6 +2882,23 @@
    "geprueft": ""
   },
   {
+   "id": "2027-02-16-mental-health-cafe-austausch-unter-studierenden",
+   "titel": "Mental Health Café: Austausch unter Studierenden",
+   "datum": "2027-02-16",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–16:00 · Kleiner Saal, Clubhaus (Wilhelmstraße 30)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
+   "quelle_text": "",
+   "info": "Offener Austausch unter Studierenden über mentale Gesundheit mit kurzem Themeninput; das studentische Erste-Hilfe-Team für psychische Gesundheit ist dabei. Teilnahme ohne Anmeldung.",
+   "geprueft": ""
+  },
+  {
    "id": "2027-02-21-tcp-anmeldeschluss-studienleistungen-ws-2026-27",
    "titel": "TCP-Kurse: Anmeldeschluss Studienleistungen WS 2026/27",
    "datum": "2027-02-21",
@@ -2838,6 +2949,23 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/fristen/",
    "quelle_text": "",
    "info": "Anmeldezeitraum für den Nachholtermin, An- und Abmeldung in Alma. Abmeldung bis einen Werktag vor der Prüfung, bei mündlichen bis zum sechsten Werktag vorher (ohne Samstage, § 22 Prüfungsordnung).",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-03-16-mental-health-cafe-austausch-unter-studierenden",
+   "titel": "Mental Health Café: Austausch unter Studierenden",
+   "datum": "2027-03-16",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–16:00 · Kleiner Saal, Clubhaus (Wilhelmstraße 30)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
+   "quelle_text": "",
+   "info": "Offener Austausch unter Studierenden über mentale Gesundheit mit kurzem Themeninput; das studentische Erste-Hilfe-Team für psychische Gesundheit ist dabei. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {
