@@ -114,6 +114,13 @@
    "titel": "Unternehmerisch-strategische Perspektive"
   },
   {
+   "sha256": "703038eca872aba813dde96a11d385d6828ec2b49b2833981c0a40e53c872d40",
+   "code": "B110",
+   "art": "Lösung",
+   "nummer": 3,
+   "titel": "Finanzielle Perspektive"
+  },
+  {
    "sha256": "bb9b7a2d82beee4c50fac2324d915b6e3ad9f89c54dea5b02ba65e9159b36d8b",
    "code": "B110",
    "art": "Sonstiges",
@@ -1259,6 +1266,20 @@
    "art": "Übung",
    "nummer": 7,
    "titel": "Analyse von Daten mit Platz zum Rechnen"
+  },
+  {
+   "sha256": "14cb9fdf589a198d8610cc3807c62620f0325bd63410313f8c659c1bd48ecf1c",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 8,
+   "titel": "Bedingte Mittel Kovarianz und Korrelation"
+  },
+  {
+   "sha256": "fb20cb549299940c67b56651c71136d384e90d3a9a5488ce3fc0bf85f3154785",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 8,
+   "titel": "Bedingte Mittel Kovarianz und Korrelation mit Platz zum Rechnen"
   },
   {
    "sha256": "a866901215cfb676f17f6692cad482d5a53f1291c80e208ae0ba1a845644e98e",
