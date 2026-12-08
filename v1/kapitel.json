@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-04",
+ "stand": "2026-12-08",
  "module": [
   {
    "code": "B110",
@@ -184,8 +184,8 @@
   {
    "code": "E101",
    "semester": "WS 2026/27",
-   "quelle": "CORE „Die Wirtschaft“; Folien 01–07 nennen Einheiten aus 1–4 und 7; Rest vorläufig",
-   "stand": "2026-12-01",
+   "quelle": "CORE „Die Wirtschaft“; Folien 01–08 nennen Einheiten aus 1–4, 7 und 8; Rest vorläufig",
+   "stand": "2026-12-08",
    "vorlaeufig": true,
    "kapitel": [
     {
@@ -552,6 +552,7 @@
     {
      "nr": "8",
      "titel": "Angebot und Nachfrage: Preisbildung und Wettbewerb auf Märkten",
+     "folien": 8,
      "url": "https://books.core-econ.org/the-economy-v1/book/de/text/08.html",
      "teile": [
       {
