@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "gruppen": [
   {
    "id": "fachbereich",
@@ -10,7 +10,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     },
     {
      "art": "instagram",
@@ -19,7 +19,7 @@
     {
      "art": "newsletter",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -41,7 +41,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -59,7 +59,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     },
     {
      "art": "instagram",
@@ -85,7 +85,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     },
     {
      "art": "instagram",
@@ -208,12 +208,12 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     },
     {
      "art": "rundmail",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -239,7 +239,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -254,6 +254,10 @@
     {
      "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/fristen/",
      "titel": "Fristen"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
+     "titel": "Prüfungstermine Bachelor und Master"
     }
    ]
   },
@@ -265,7 +269,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -283,7 +287,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -301,7 +305,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -323,7 +327,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -345,7 +349,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -399,7 +403,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -421,7 +425,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [
@@ -443,7 +447,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-07"
+     "zuletzt": "2026-12-08"
     }
    ],
    "webseiten": [

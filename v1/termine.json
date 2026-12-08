@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -35,7 +35,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=38967&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-39062-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=59526&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-59527-237-20260901",
@@ -107,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=59527&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-61966-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=61966&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-90647-237-20260901",
@@ -143,7 +143,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-07"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -179,7 +179,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-05"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-07"
+   "geprueft": "2026-12-08"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -349,40 +349,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-06-science-innovation-days-wissenschaftsfestival",
-   "titel": "Science & Innovation Days: Wissenschaftsfestival der Uni",
-   "datum": "2026-11-06",
-   "bis": "2026-11-07",
-   "uhrzeit": "",
-   "ort": "ab 12:00 · Neckawa (Wöhrdstraße 25) und weitere Orte in Tübingen",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail der Stabsstelle Hochschulkommunikation vom 29.10.2026 („Einladung zu den Science & Innovation Days 2026“)",
-   "info": "Wissenschaftsfestival der Universität mit Science Fair, Lunchtalks, Workshops und Ausstellungen an vielen Orten. Kostenfrei, für einige Formate Anmeldung auf der Festivalseite empfohlen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-07-student-science-slam",
-   "titel": "Student Science Slam: Studierende stellen ihre Forschung vor",
-   "datum": "2026-11-07",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 19:30 · Neckawa (Wöhrdstraße 25)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail der Stabsstelle Hochschulkommunikation vom 29.10.2026 („Einladung zu den Science & Innovation Days 2026“); Rundmail des Zentrums für Medienkompetenz vom 30.09.2026",
-   "info": "Abschlussabend der Science & Innovation Days, an dem Studierende in Kurzvorträgen eigene Projekte vorstellen und das Publikum abstimmt. Eintritt frei.",
    "geprueft": ""
   },
   {
