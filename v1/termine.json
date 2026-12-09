@@ -352,22 +352,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-11-08-faktor-14-expose-einreichen-freiwillig",
-   "titel": "Studierendenmagazin Faktor 14: Exposé einreichen (freiwillig)",
-   "datum": "2026-11-08",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Mail an die Faktor-14-Redaktion (Antwort auf die Rundmail)",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail Faktor 14 Magazin vom 15.10.2026",
-   "info": "Das studentische Wissenschaftsmagazin Faktor 14 sucht Artikel über eigene Forschung (z. B. Haus- oder Abschlussarbeit); Exposé von höchstens einer A4-Seite per Mail an die Redaktion.",
-   "geprueft": ""
-  },
-  {
    "id": "2026-11-09-fachschaftssitzung",
    "titel": "Fachschaftssitzung",
    "datum": "2026-11-09",
@@ -2026,6 +2010,23 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-09-hochschulsport-buchung-der-tanztage-freiwillig",
+   "titel": "Hochschulsport: Buchung der Tanztage (freiwillig)",
+   "datum": "2026-12-09",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "online",
+   "kategorie": "Frist",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
+   "quelle_text": "",
+   "info": "Die Buchung für die beiden Schnupper-Tanztage des Hochschulsports im Januar ist geöffnet. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-09-lehrevaluation-s100-mathe",
    "titel": "Lehrevaluation S100 Mathe",
    "datum": "2026-12-09",
@@ -2764,6 +2765,23 @@
    "geprueft": ""
   },
   {
+   "id": "2027-01-16-hochschulsport-tanztag-zum-reinschnuppern-nach-anmeldung",
+   "titel": "Hochschulsport: Tanztag zum Reinschnuppern (nach Anmeldung)",
+   "datum": "2027-01-16",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "Ort folgt",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
+   "quelle_text": "",
+   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "geprueft": ""
+  },
+  {
    "id": "pruefungsplan-ws-2026-27-e376-ht",
    "titel": "Prüfung E376 A toolkit for writing your Bachelor's thesis in Microeconomics",
    "datum": "2027-01-17",
@@ -2965,6 +2983,23 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Prüfung laut Prüfungsplan der Lehrstühle; Uhrzeit und Form beim Lehrstuhl. Anmeldung in Alma nur vom 25.11.2026 bis 09.12.2026 (eigener Zeitraum).",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-23-hochschulsport-tanztag-zum-reinschnuppern-nach-anmeldung",
+   "titel": "Hochschulsport: Tanztag zum Reinschnuppern (nach Anmeldung)",
+   "datum": "2027-01-23",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "Ort folgt",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
+   "quelle_text": "",
+   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
    "geprueft": ""
   },
   {

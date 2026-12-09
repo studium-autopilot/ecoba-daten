@@ -1,31 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "angebote": [
-  {
-   "id": "vortrag-136281",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Der Wert der Wissenschaften im Zeitalter von KI",
-   "datum": "2026-12-08",
-   "von": "18:15",
-   "ort": "Hörsaal 21, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/der-wert-der-wissenschaften-im-zeitalter-von-ki/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
-  {
-   "id": "vortrag-136323",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Katholiken und Katholikinnen im Nationalsozialismus. Mit Seitenblicken auf Faschismus und Kirche(n) im 20. Jahrhundert",
-   "datum": "2026-12-08",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/katholiken-und-katholikinnen-im-nationalsozialismus-mit-seitenblicken-auf-faschismus-und-kirchen-im-20-jahrhundert/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "ub-23efe0f29e",
    "kategorie": "ub",
@@ -738,6 +714,30 @@
    "von": "18:15",
    "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/politischer-antisemitismus-im-postfaktischen-zeitalter-formen-und-ursachen-in-demokratien-des-21-jahrhunderts/",
+   "gruppe": "studium-generale",
+   "thema": "engagement"
+  },
+  {
+   "id": "ub-e555131359",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-03",
+   "von": "14:00",
+   "bis": "16:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "vortrag-136404",
+   "kategorie": "vortrag",
+   "reihe": "Studium Generale",
+   "titel": "Tscherniwzi / Czernowitz",
+   "datum": "2027-02-03",
+   "von": "18:15",
+   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
+   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/tscherniwzi-czernowitz/",
    "gruppe": "studium-generale",
    "thema": "engagement"
   }
