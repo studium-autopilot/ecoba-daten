@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "erstellt": "2026-12-10T07:40:16Z",
+ "erstellt": "2026-12-10T12:39:09Z",
  "dateien": {
   "termine.json": {
    "sha256": "fba7d3e9b8f8ce0e2051ef65a6ba5bb8e692c22d7ca8f1f79a6b42719aa6c4dc",
@@ -31,7 +31,7 @@
    "groesse": 16782
   },
   "unterlagen.json": {
-   "sha256": "d58ee0edbac5c46cf7b08cfd71fe4a84024a6a2f56ce55f4f3e970545b781f71",
+   "sha256": "825e9d388d792e34f5610ab53f4083ed05e4c008cf8032d6b44f595f1beabf3b",
    "groesse": 38328
   },
   "quellen.json": {
