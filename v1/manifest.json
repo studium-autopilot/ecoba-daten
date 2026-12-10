@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "erstellt": "2026-12-10T12:39:09Z",
+ "erstellt": "2026-12-10T14:23:57Z",
  "dateien": {
   "termine.json": {
    "sha256": "fba7d3e9b8f8ce0e2051ef65a6ba5bb8e692c22d7ca8f1f79a6b42719aa6c4dc",
@@ -19,8 +19,8 @@
    "groesse": 29375
   },
   "veranstaltungen.json": {
-   "sha256": "cb74d32cae24d851b212487f0889a7c9461a9f072df79c0340e96dcac4b7e270",
-   "groesse": 84502
+   "sha256": "2b48bb4afcca3bda7219a8af4af7c68508f63331f4b1dd568cf0a1e17dfe37c3",
+   "groesse": 87899
   },
   "kapitel.json": {
    "sha256": "cda0dab6e64323609ecd7ea747839c0a488aefdfe807d17c95c98da1e3094a64",
