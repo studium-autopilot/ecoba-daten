@@ -1,31 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "angebote": [
-  {
-   "id": "ub-23efe0f29e",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-09",
-   "von": "14:00",
-   "bis": "16:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "vortrag-136389",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Bukarest",
-   "datum": "2026-12-09",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/bukarest/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "ub-8cd5e1b06f",
    "kategorie": "ub",
@@ -200,12 +176,12 @@
    "thema": "engagement"
   },
   {
-   "id": "welcome-e821b547c7",
+   "id": "welcome-8ac26022b2",
    "kategorie": "welcome",
    "reihe": "Welcome Center (internationale Promovierende und Postdocs)",
    "titel": "Weihnachtsmarkt Esslingen",
    "datum": "2026-12-18",
-   "url": "https://uni-tuebingen.de/international/welcome-center/veranstaltungen-freizeit/veranstaltungskalender/",
+   "url": "https://uni-tuebingen.de/international/welcome-center/veranstaltungen-freizeit/weihnachtsmarkt-esslingen/",
    "thema": "freizeit"
   },
   {
@@ -218,6 +194,16 @@
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
+  },
+  {
+   "id": "sport-8f9cfbb65d",
+   "kategorie": "sport",
+   "reihe": "Hochschulsport",
+   "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
+   "datum": "2026-12-21",
+   "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit"
   },
   {
    "id": "ub-0bc9da45ce",
@@ -740,6 +726,18 @@
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/tscherniwzi-czernowitz/",
    "gruppe": "studium-generale",
    "thema": "engagement"
+  },
+  {
+   "id": "ub-b20dae7453",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-04",
+   "von": "13:00",
+   "bis": "15:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
   }
  ]
 }

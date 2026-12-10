@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-04",
+ "stand": "2026-12-10",
  "veranstaltungen": [
   {
    "id": "ws-2026-27-b110-tutorium-1-di-1000",
@@ -877,31 +877,6 @@
    ],
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44054&periodId=237"
-  },
-  {
-   "id": "ws-2026-27-b321-vorlesung-1-20261109-1800",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "Brand Management",
-   "gruppe": "1",
-   "tag": "Mo",
-   "von": "18:00",
-   "bis": "22:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-09",
-    "bis": "2026-11-09"
-   },
-   "raum": "",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=55533&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
   },
   {
    "id": "ws-2026-27-b321-vorlesung-1-20261110-1800",
@@ -2441,31 +2416,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-e380-seminar-1-20261109-1200",
-   "code": "E380",
-   "art": "Seminar",
-   "titel": "Be ready for your thesis in Empirical Economics",
-   "gruppe": "1",
-   "tag": "Mo",
-   "von": "12:00",
-   "bis": "18:00",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-09",
-    "bis": "2026-11-09"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=57400&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-e380-seminar-1-20261111-1000",
    "code": "E380",
    "art": "Seminar",
@@ -2631,12 +2581,6 @@
     "2026-12-30",
     "2027-01-06"
    ],
-   "aenderungen": [
-    {
-     "datum": "2026-12-09",
-     "raum": "Hörsaal 22 (Kupferbau)"
-    }
-   ],
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=46218&periodId=237"
   },
@@ -2753,12 +2697,6 @@
     "2026-12-23",
     "2026-12-30",
     "2027-01-06"
-   ],
-   "aenderungen": [
-    {
-     "datum": "2026-12-09",
-     "raum": "Seminarraum U006 (WiWi Naukler)"
-    }
    ],
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=46218&periodId=237"
