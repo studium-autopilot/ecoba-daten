@@ -3479,6 +3479,22 @@
    "geprueft": ""
   },
   {
+   "id": "2027-02-04-fragestunde-s100-mathe-letzte-vorlesungswoche",
+   "titel": "Fragestunde S100 Mathe: letzte Vorlesungswoche",
+   "datum": "2027-02-04",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "10:15–11:45 und 14:15–15:45 · Hörsaal 25, Kupferbau (Hölderlinstraße 5)",
+   "kategorie": "Lehre",
+   "status": "offiziell",
+   "code": "S100",
+   "thema": "pflicht",
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5728250",
+   "quelle_text": "",
+   "info": "Die Vorlesung der letzten Semesterwoche in S100 ist laut Wochenplan des Kurses eine Fragestunde vor der Klausur.",
+   "geprueft": ""
+  },
+  {
    "id": "pruefungsplan-ws-2026-27-b351-ht",
    "titel": "Prüfung B351 Steuerliches Rechnungswesen",
    "datum": "2027-02-04",
