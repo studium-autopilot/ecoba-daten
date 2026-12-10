@@ -839,6 +839,8 @@ im Repo des Plugins.
 1. Nur Einträge nach Freigabeliste (Kategorie, öffentliche Quelle oder Rundmail an alle, nichts mit `persoenlich: true`,
    Persönliches nur mit `teilen: true`); nur die Felder oben; **nie** den Notiztext. `semester.json` kommt aus dem Frontmatter
    von `System/Daten/Semester.md` im Tresor des Autors; fehlt die Datei, fehlt `semester.json` (Geräte behalten ihren Stand).
+   Eine Prüfungsphase, die dort geschätzt ist oder fehlt, kommt seit 10.12.2026 aus dem gelesenen Prüfungsplan der Pflicht- und
+   Profilbildungsmodule des Prüfungsamts: erster bis letzter Prüfungstag, `status` `offiziell`, Plan und Stand im `hinweis`.
 2. Vor dem Veröffentlichen dieselben Prüfungen wie das Plugin (Schema, Grenzen, Domains), dazu Scan auf persönliche Daten und
    eine Höchstzahl an Änderungen je Lauf. Ein **Scan-Treffer hält nur diesen Eintrag zurück** (wie das KI-Urteil
    „persönlich“; eine schon veröffentlichte Fassung bleibt) und steht im Protokoll unter „Termine nicht an alle geteilt“.
