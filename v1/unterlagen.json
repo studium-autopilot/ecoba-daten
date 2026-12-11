@@ -385,6 +385,20 @@
    "titel": "Vorlage Aufgabe 27 Bilanzen"
   },
   {
+   "sha256": "10b0f77f478b159ccac2ce43874ae4ad2e700126dbf298fef9069634f971582e",
+   "code": "B180",
+   "art": "Tutorium",
+   "nummer": 9,
+   "titel": "Anschaffungs- und Herstellungskosten und Folgebewertung"
+  },
+  {
+   "sha256": "4e8a2b710f11ab4480b442cf90cdb7530702e3b3606aa5c2c4d8095135c81b03",
+   "code": "B180",
+   "art": "Tutorium",
+   "nummer": 9,
+   "titel": "Vorlage Aufgabe 28 Herstellungskosten"
+  },
+  {
    "sha256": "c888e344b60b2982fc0930d9a75de62822f8a65dbc3d2c16ee7e84948c0ace25",
    "code": "B180",
    "art": "Tutorium",
