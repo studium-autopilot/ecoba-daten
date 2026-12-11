@@ -916,32 +916,6 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44054&periodId=237"
   },
   {
-   "id": "ws-2026-27-b321-vorlesung-1-20261110-1800",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "Brand Management",
-   "gruppe": "1",
-   "tag": "Di",
-   "von": "18:00",
-   "bis": "22:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-10",
-    "bis": "2026-11-10"
-   },
-   "raum": "",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=55533&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b321-vorlesung-1-20261117-1800",
    "code": "B321",
    "art": "Vorlesung",

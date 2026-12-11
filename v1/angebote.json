@@ -1,57 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "angebote": [
-  {
-   "id": "ub-8cd5e1b06f",
-   "kategorie": "ub",
-   "reihe": "Informationen finden und bewerten",
-   "titel": "KI Prompting im Schreibprozess (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-10",
-   "von": "10:00",
-   "bis": "11:30",
-   "ort": "online",
-   "online": true,
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "ub-f0ed6da5d1",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-10",
-   "von": "13:00",
-   "bis": "15:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "ub-2d48214df2",
-   "kategorie": "ub",
-   "reihe": "Veranstaltungen unserer Partneruniversitäten aus dem „Netzwerk Informations…",
-   "titel": "Einführung in Google Scholar (Veranstaltungen der KIT Bibliothek)",
-   "datum": "2026-12-10",
-   "von": "14:00",
-   "bis": "15:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "vortrag-136434",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Klimaanpassung und Hitzeschutz für Stadt und Universität Tübingen",
-   "datum": "2026-12-10",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/klimaanpassung-und-hitzeschutz-fuer-stadt-und-universitaet-tuebingen/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "ub-8b8794c29d",
    "kategorie": "ub",
@@ -735,6 +685,19 @@
    "datum": "2027-02-04",
    "von": "13:00",
    "bis": "15:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-21082c55d5",
+   "kategorie": "ub",
+   "reihe": "Informationen finden und bewerten",
+   "titel": "Recherche-Schulung (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-05",
+   "von": "10:00",
+   "bis": "12:00",
+   "ort": "Schulungsraum B004, Bonatzbau UB",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
