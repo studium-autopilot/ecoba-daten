@@ -942,32 +942,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b321-vorlesung-1-20261111-1800",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "Brand Management",
-   "gruppe": "1",
-   "tag": "Mi",
-   "von": "18:00",
-   "bis": "22:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-11",
-    "bis": "2026-11-11"
-   },
-   "raum": "",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=55533&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b321-vorlesung-1-20261118-1800",
    "code": "B321",
    "art": "Vorlesung",
@@ -2485,32 +2459,6 @@
    "sprache": "englisch",
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36876&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
-   "id": "ws-2026-27-e380-seminar-1-20261111-1000",
-   "code": "E380",
-   "art": "Seminar",
-   "titel": "Be ready for your thesis in Empirical Economics",
-   "gruppe": "1",
-   "tag": "Mi",
-   "von": "10:00",
-   "bis": "14:00",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-11",
-    "bis": "2026-11-11"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=57400&periodId=237",
    "belegfristen": [
     {
      "beginn": "2026-08-01T00:00",

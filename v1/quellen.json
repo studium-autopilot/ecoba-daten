@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "gruppen": [
   {
    "id": "fachbereich",
@@ -10,17 +10,17 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     },
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     },
     {
      "art": "newsletter",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -42,7 +42,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -60,12 +60,12 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     },
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -87,12 +87,12 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     },
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -114,7 +114,7 @@
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -132,7 +132,7 @@
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -150,7 +150,7 @@
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -168,7 +168,7 @@
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -186,7 +186,7 @@
     {
      "art": "instagram",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -216,12 +216,12 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     },
     {
      "art": "rundmail",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -247,7 +247,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -277,7 +277,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -295,7 +295,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -313,7 +313,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -335,7 +335,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -357,7 +357,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -411,7 +411,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -433,7 +433,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
@@ -455,7 +455,7 @@
     {
      "art": "web",
      "status": "geprueft",
-     "zuletzt": "2026-12-11"
+     "zuletzt": "2026-12-12"
     }
    ],
    "webseiten": [
