@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-10"
+   "geprueft": "2026-12-13"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-11"
+   "geprueft": "2026-12-13"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -367,40 +367,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/hiddenpages/newsfullview-aktuelles/article/nutzersperrungen-nach-angriff-auf-webmail/",
    "quelle_text": "",
    "info": "Nach einem Angriff auf Webmail setzte das ZDV die Anmeldedaten möglicherweise betroffener Uni-Konten zurück. Klappt die Anmeldung beim Datenspiegel nicht, neues Datenblatt mit Ausweis abholen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-12-vortrag-des-college-of-fellows-algorithmen-als-soziale-akteure",
-   "titel": "Vortrag des College of Fellows „Algorithmen als soziale Akteure und juristische Personen?“",
-   "datum": "2026-11-12",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "18:00 · Alte Aula (Münzgasse 30)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des College of Fellows vom 03.11.2026",
-   "info": "Abendvortrag auf Deutsch zur Frage, ob autonome Algorithmen als soziale Akteure oder juristische Personen gelten können. Die Einladung nennt keine Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-12-vortrag-erfolgreiches-pruefungsmanagement",
-   "titel": "Vortrag „Erfolgreiches und effizientes Prüfungsmanagement“ (Reihe Studieren mit Plan der Studienberatung)",
-   "datum": "2026-11-12",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "16:15–17:45 · Hörsaal AA, Alte Archäologie (Nauklerstraße 2)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "studienberatung",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/beratung-und-info/zentrale-studienberatung/angebote-fuer-studierende/studieren-mit-plan/erfolgreiches-und-effizientes-pruefungsmanagement/",
-   "quelle_text": "",
-   "info": "Vortrag der Zentralen Studienberatung und der Psychotherapeutischen Beratungsstelle des Studierendenwerks zum Umgang mit den Anforderungen im Studium. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {

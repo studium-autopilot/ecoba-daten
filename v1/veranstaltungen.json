@@ -968,32 +968,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b321-vorlesung-1-20261112-1800",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "Brand Management",
-   "gruppe": "1",
-   "tag": "Do",
-   "von": "18:00",
-   "bis": "22:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-12",
-    "bis": "2026-11-12"
-   },
-   "raum": "",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=55533&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b321-vorlesung-75199-1-20270114-1000",
    "code": "B321",
    "art": "Vorlesung",
@@ -1181,27 +1155,6 @@
      "ende": "2026-10-11T23:59"
     }
    ]
-  },
-  {
-   "id": "ws-2026-27-b350-vorlesung-1-20261112-1530",
-   "code": "B350",
-   "art": "Vorlesung",
-   "titel": "Grundlagen der Besteuerung",
-   "gruppe": "1",
-   "tag": "Do",
-   "von": "15:30",
-   "bis": "19:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-12",
-    "bis": "2026-11-12"
-   },
-   "raum": "Seminarraum E 03 (WiWi Sem Mohl)",
-   "bemerkung": "Vorlesung",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44149&periodId=237"
   },
   {
    "id": "ws-2026-27-b350-vorlesung-1-20261119-1530",
@@ -2459,32 +2412,6 @@
    "sprache": "englisch",
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36876&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
-   "id": "ws-2026-27-e380-seminar-1-20261112-1000",
-   "code": "E380",
-   "art": "Seminar",
-   "titel": "Be ready for your thesis in Empirical Economics",
-   "gruppe": "1",
-   "tag": "Do",
-   "von": "10:00",
-   "bis": "14:00",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-12",
-    "bis": "2026-11-12"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=57400&periodId=237",
    "belegfristen": [
     {
      "beginn": "2026-08-01T00:00",
