@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "erstellt": "2026-12-14T04:38:37Z",
+ "erstellt": "2026-12-14T05:41:46Z",
  "dateien": {
   "termine.json": {
-   "sha256": "ab57c6286b3211b1cf7b7bd7c713b7eb112a3a913a788f12cf5a1106e3839a53",
-   "groesse": 226324
+   "sha256": "55f3695287dff08ebbd49354c0183f324e8dd53c73d1fc6403f9fd4f80df5df5",
+   "groesse": 226343
   },
   "semester.json": {
    "sha256": "0e226cdcd2ddff65198acfc49e07500f9636873d819a896a1b6f9b82db569ab3",
@@ -15,7 +15,7 @@
    "groesse": 24380
   },
   "angebote.json": {
-   "sha256": "36a3feba79ce60175dec2e3f10dac4b18eee623b361b412b4001761427c060a2",
+   "sha256": "0eec64e82afefe171b7555ff3243aae5170fc61d8d26f58dad5d08caf76a264f",
    "groesse": 26885
   },
   "veranstaltungen.json": {
@@ -35,7 +35,7 @@
    "groesse": 38938
   },
   "quellen.json": {
-   "sha256": "8255745885f29148b6a1bd2618671b45f4a672c77c349cc86ff3b89e6363023d",
+   "sha256": "5c51cb7021306705a52518bd6c28cc7c474965fd98c6db9d658b44ce6e677f50",
    "groesse": 10536
   }
  },
