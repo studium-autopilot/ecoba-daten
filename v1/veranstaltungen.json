@@ -995,33 +995,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b321-vorlesung-75199-1-20261113-1000",
-   "code": "B321",
-   "art": "Vorlesung",
-   "titel": "International Marketing",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "10:00",
-   "bis": "12:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-13",
-    "bis": "2026-11-13"
-   },
-   "raum": "",
-   "bemerkung": "online",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=75199&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b321-vorlesung-75199-1-20261211-0900",
    "code": "B321",
    "art": "Vorlesung",
@@ -1359,48 +1332,6 @@
    "zeitraum": {
     "von": "2027-01-07",
     "bis": "2027-01-07"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "bemerkung": "Vorlesung",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44150&periodId=237"
-  },
-  {
-   "id": "ws-2026-27-b351-vorlesung-1-20261113-0830",
-   "code": "B351",
-   "art": "Vorlesung",
-   "titel": "Steuerliches Rechnungswesen",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "08:30",
-   "bis": "12:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-13",
-    "bis": "2026-11-13"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "bemerkung": "Vorlesung",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44150&periodId=237"
-  },
-  {
-   "id": "ws-2026-27-b351-vorlesung-1-20261113-1415",
-   "code": "B351",
-   "art": "Vorlesung",
-   "titel": "Steuerliches Rechnungswesen",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "14:15",
-   "bis": "17:45",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-13",
-    "bis": "2026-11-13"
    },
    "raum": "Seminarraum 331 (WiWi Sem Mohl)",
    "bemerkung": "Vorlesung",
