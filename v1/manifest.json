@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "erstellt": "2026-12-14T12:39:35Z",
+ "erstellt": "2026-12-14T16:38:07Z",
  "dateien": {
   "termine.json": {
    "sha256": "55f3695287dff08ebbd49354c0183f324e8dd53c73d1fc6403f9fd4f80df5df5",
@@ -23,16 +23,16 @@
    "groesse": 82184
   },
   "kapitel.json": {
-   "sha256": "d17bd02baaaf9d0d27be64584c0ba4ae1a7250e40eb70d20278720b1543c926f",
-   "groesse": 26977
+   "sha256": "0e982e56ff74acd3d7180864771b07a2a58a7ae076ba20ab9410a32ae0b91bd9",
+   "groesse": 27009
   },
   "literatur.json": {
    "sha256": "f2748ac8944b5a78623e82f9e1a53dd75483250c2ea99808ee50d87463e00e12",
    "groesse": 17063
   },
   "unterlagen.json": {
-   "sha256": "3e776164549e21f051a6a1cce822aa9d04f2e85a08051bb008b4893802eb065a",
-   "groesse": 39526
+   "sha256": "f51d24ac12ec6bf54963c8954ce0da83411407cbf1ac64d007c6ced88e71999b",
+   "groesse": 39743
   },
   "quellen.json": {
    "sha256": "4c886d42a027905499b3a3122a36c7ea8fd71e8b191de0f5a3cb370029ae8e88",

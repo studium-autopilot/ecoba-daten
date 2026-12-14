@@ -6,7 +6,7 @@
    "code": "B110",
    "semester": "WS 2026/27",
    "quelle": "Folien 00, S. 9 (Thematische Gliederung); Teile aus Folien 03, S. 6 und Folien 04, S. 6",
-   "stand": "2026-12-04",
+   "stand": "2026-12-14",
    "kapitel": [
     {
      "nr": "1",
@@ -72,6 +72,7 @@
      "titel": "Kundenperspektive",
      "seiten": 40,
      "folien": 4,
+     "vorlesung": "2026-12-14",
      "teile": [
       {
        "nr": "4.1",
