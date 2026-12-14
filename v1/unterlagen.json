@@ -128,7 +128,7 @@
    "titel": "Unternehmerisch-strategische Perspektive"
   },
   {
-   "sha256": "703038eca872aba813dde96a11d385d6828ec2b49b2833981c0a40e53c872d40",
+   "sha256": "2714278946c8fd48c2d08527a8f045c80ef79e68086f4e39983bd7847f3967e2",
    "code": "B110",
    "art": "Lösung",
    "nummer": 3,
@@ -230,6 +230,13 @@
    "art": "Übung",
    "nummer": 3,
    "titel": "Finanzielle Perspektive"
+  },
+  {
+   "sha256": "fa45649b7650b4326c37644a840dcb05b7b82ca2fea7fd0dcbecf7ea19c7737f",
+   "code": "B110",
+   "art": "Übung",
+   "nummer": 4,
+   "titel": "Kundenperspektive"
   },
   {
    "sha256": "909260ce9caf98c7030ff22f43e797f67a0d78860330bb517c3216d011a97141",
@@ -1171,6 +1178,20 @@
    "art": "Lab",
    "nummer": 6,
    "titel": "Daten datenLab8a mit X Y und Z"
+  },
+  {
+   "sha256": "9e623739401c4d18222f28a6023ce0047710badf6c6e976a57c4ff8e3b895483",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 6,
+   "titel": "Notebook Kovarianz und Korrelation"
+  },
+  {
+   "sha256": "6768fcafeccd461c6461392e7903f2802bd2458ffa469d1ca1d6019624b0453d",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 6,
+   "titel": "Notebook Kovarianz und Korrelation mit Ausgaben"
   },
   {
    "sha256": "4d69635078b0cfc5902bfc7225c6363d99c035f7873e99ca9aa4c25fe663331c",
