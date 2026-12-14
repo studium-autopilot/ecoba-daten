@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-08",
+ "stand": "2026-12-14",
  "module": [
   {
    "code": "B110",
@@ -43,8 +43,8 @@
   {
    "code": "B180",
    "semester": "WS 2026/27",
-   "stand": "2026-11-13",
-   "quelle": "B180 Folien 00 Einführung, S. 14; Folien 01, S. 23; Folien 02, S. 19, 88 und 91; Folien 03, S. 49 und 67",
+   "stand": "2026-12-14",
+   "quelle": "B180 Folien 00 Einführung, S. 14; Folien 01, S. 23; Folien 02, S. 19, 88 und 91; Folien 03, S. 49 und 67; Folien 04, S. 43",
    "hinweis": "Lehrbücher der Vorlesung; zu jedem Kapitel nennen die Folien die passenden Stellen, für Kapitel III zusätzlich einen Aufsatz als Pflichtlektüre.",
    "beleg": {
     "art": "Folien",
@@ -127,6 +127,17 @@
      },
      "stellen": {
       "zimmermann": "S. 102–111 (Abschnitt 3.1.1)"
+     }
+    },
+    {
+     "zu": "IV Bilanz: Darstellung der Vermögenslage",
+     "beleg": {
+      "art": "Folien",
+      "nummer": 4,
+      "seite": 43
+     },
+     "stellen": {
+      "zimmermann": "S. 117–135 (Abschnitt 3.2), 186–195 (4.2), 196–211 (4.4)"
      }
     }
    ]

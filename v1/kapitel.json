@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-08",
+ "stand": "2026-12-14",
  "module": [
   {
    "code": "B110",
@@ -111,8 +111,8 @@
   {
    "code": "B180",
    "semester": "WS 2026/27",
-   "quelle": "Folien 00, S. 6 (Veranstaltungsinhalte); Gliederungen in Folien 02, S. 4 und Folien 03, S. 3",
-   "stand": "2026-11-13",
+   "quelle": "Folien 00, S. 6 (Veranstaltungsinhalte); Gliederungen in Folien 02, S. 4, Folien 03, S. 3 und Folien 04, S. 3",
+   "stand": "2026-12-14",
    "kapitel": [
     {
      "nr": "I",
@@ -167,7 +167,26 @@
     {
      "nr": "IV",
      "titel": "Bilanz: Darstellung der Vermögenslage",
-     "folien": 4
+     "seiten": 43,
+     "folien": 4,
+     "teile": [
+      {
+       "nr": "1",
+       "titel": "Gliederung der Bilanz"
+      },
+      {
+       "nr": "2",
+       "titel": "Ansatz von Vermögen und Schulden"
+      },
+      {
+       "nr": "3",
+       "titel": "Bewertung"
+      },
+      {
+       "nr": "4",
+       "titel": "Ausgewählte Bilanzierungsfragen"
+      }
+     ]
     },
     {
      "nr": "V",
