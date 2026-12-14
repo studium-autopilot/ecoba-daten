@@ -1152,6 +1152,20 @@
    "titel": "Notebook Einlesen Faktoren und Kontingenztabellen mit Ausgaben"
   },
   {
+   "sha256": "ba3a83596e69e3eb278166e3359aeec9bc0b3af24f1634372f4bd2fad461ad02",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 6,
+   "titel": "Daten RenditeDatenLab8 Renditen dreier Anlagen"
+  },
+  {
+   "sha256": "bafc113512b5fb5bdcede72fc0483e141f92af47f30fd985036a4cb011dd8b91",
+   "code": "S110",
+   "art": "Lab",
+   "nummer": 6,
+   "titel": "Daten datenLab8a mit X Y und Z"
+  },
+  {
    "sha256": "4d69635078b0cfc5902bfc7225c6363d99c035f7873e99ca9aa4c25fe663331c",
    "code": "S110",
    "art": "Literatur",
