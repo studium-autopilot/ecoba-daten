@@ -219,6 +219,11 @@
      "zuletzt": "2026-12-14"
     },
     {
+     "art": "newsletter",
+     "status": "geprueft",
+     "zuletzt": "2026-12-14"
+    },
+    {
      "art": "rundmail",
      "status": "geprueft",
      "zuletzt": "2026-12-14"
@@ -334,6 +339,11 @@
    "kanaele": [
     {
      "art": "web",
+     "status": "geprueft",
+     "zuletzt": "2026-12-14"
+    },
+    {
+     "art": "newsletter",
      "status": "geprueft",
      "zuletzt": "2026-12-14"
     }
