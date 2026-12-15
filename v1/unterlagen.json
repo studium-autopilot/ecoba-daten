@@ -636,6 +636,13 @@
    "titel": "Preiselastizität und Monopol"
   },
   {
+   "sha256": "3b15882deb0ef2c89b686d8e42e43c0c0f0439a0b20f2d41065bdae6ae09f89d",
+   "code": "E101",
+   "art": "Übung",
+   "nummer": 10,
+   "titel": "Marktgleichgewicht"
+  },
+  {
    "sha256": "975e46142b0602fa36f7b84a3e77c44154a0ebe67f57b2367bcfae39781da6dd",
    "code": "S100",
    "art": "Altklausur",
@@ -1385,6 +1392,20 @@
    "art": "Übung",
    "nummer": 8,
    "titel": "Bedingte Mittel Kovarianz und Korrelation mit Platz zum Rechnen"
+  },
+  {
+   "sha256": "931fad9a2f766f7943b71a34cf3548a6d95445a1567dc412ccd294a2868ef1f1",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 9,
+   "titel": "Portfolios und Kontingenzkoeffizient"
+  },
+  {
+   "sha256": "67b6d4d2c05da87c821ee225e3d41cb299389de1b1cfc62bf5d6ee3bfb280d46",
+   "code": "S110",
+   "art": "Übung",
+   "nummer": 9,
+   "titel": "Portfolios und Kontingenzkoeffizient mit Platz zum Rechnen"
   },
   {
    "sha256": "a866901215cfb676f17f6692cad482d5a53f1291c80e208ae0ba1a845644e98e",
