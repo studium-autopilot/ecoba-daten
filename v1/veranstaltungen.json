@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-10",
+ "stand": "2026-12-15",
  "veranstaltungen": [
   {
    "id": "ws-2026-27-b110-tutorium-1-di-1000",
@@ -1117,7 +1117,7 @@
     "von": "2027-01-22",
     "bis": "2027-01-22"
    },
-   "raum": "Konferenzraum 209 (WiWi Sem Mohl)",
+   "raum": "Seminarraum E 03 (WiWi Sem Mohl)",
    "bemerkung": "All day block seminar",
    "sprache": "englisch",
    "semester": "WS 2026/27",
@@ -1127,7 +1127,9 @@
      "beginn": "2026-08-01T00:00",
      "ende": "2026-10-11T23:59"
     }
-   ]
+   ],
+   "raum_seit": "2027-01-22",
+   "raum_vorher": "Konferenzraum 209 (WiWi Sem Mohl)"
   },
   {
    "id": "ws-2026-27-b350-vorlesung-1-20261119-1530",
