@@ -161,7 +161,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-13"
+   "geprueft": "2026-12-16"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-15"
+   "geprueft": "2026-12-16"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -350,78 +350,6 @@
    "quelle_url": "https://uni-tuebingen.de/studium/studienangebot/ueberfachliche-kompetenzen/transdisciplinary-course-program/bachelor-1/",
    "quelle_text": "",
    "info": "Dritter Belegungszeitraum für später beginnende Kurse des Transdisciplinary Course Program, anrechenbar für Schlüsselqualifikationen. Kurs in Alma belegen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-14-buddy-programm-t-ies-anmeldung-freiwillig",
-   "titel": "Buddy-Programm der T-IES Winter School: Anmeldung (freiwillig)",
-   "datum": "2026-11-15",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Online-Formular",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "bereich": "schluesselqualifikation",
-   "gruppe": "international-office",
-   "thema": "engagement",
-   "quelle_url": "https://uni-tuebingen.de/de/57648",
-   "quelle_text": "",
-   "info": "Im Buddy-Programm begleiten Studierende internationale Gäste der T-IES Winter School, mit interkulturellem Training und 2 ECTS über das TCP. Anmeldung per Online-Formular, danach Lebenslauf.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-15-anmeldefrist-meet-the-big-players",
-   "titel": "Anmeldefrist Meet the Big Players",
-   "datum": "2026-11-15",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Online-Formular mit Lebenslauf und Transcript",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "karriere",
-   "quelle_url": "",
-   "quelle_text": "Flyer „Veranstaltungen Wintersemester 2026/27“ der WiSo-Fakultät; Veranstaltungsseite Fachbereich Wirtschaftswissenschaft (abgerufen 12.10.2026)",
-   "info": "Anmeldeschluss für die Karrieremesse „Meet the Big Players“ mit acht Unternehmen. Anmeldung per Online-Formular mit Lebenslauf und Transcript, die an die Unternehmen gehen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-15-ausstellungsabschluss-was-bleibt-unimuseum",
-   "titel": "Ausstellungsabschluss „Was bleibt“: offener Nachmittag im Unimuseum",
-   "datum": "2026-11-15",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "12:00–15:00 · Kabinettraum, Schloss Hohentübingen (Burgsteige 11)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Museums der Universität Tübingen (MUT) vom 06.11.2026",
-   "info": "Offener Nachmittag zum Ende der Ausstellung „Was bleibt“ des Universitätsmuseums über Leben, Familie und Wissenschaft, mit zwei Führungen. Teilnahme kostenlos, ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-15-b110-bwl-abgabe-tutoriumsblatt-ii-tutorium-di",
-   "titel": "B110 BWL: Abgabe Tutoriumsblatt II (Tutorium Di)",
-   "datum": "2026-11-15",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "bis 12:00 · ILIAS-Kurs B110",
-   "kategorie": "Frist",
-   "status": "geschätzt",
-   "code": "B110",
-   "thema": "pflicht",
-   "fuer": {
-    "art": "Tutorium",
-    "tag": "Di"
-   },
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
-   "quelle_text": "",
-   "info": "Abgabe der Teamlösung zu Tutoriumsblatt II für einen Bonuspunkt, Frist der Dienstag-Tutorien. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
    "geprueft": ""
   },
   {
@@ -1718,7 +1646,7 @@
    "thema": "freizeit",
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
    "quelle_text": "",
-   "info": "Die Buchung für die beiden Schnupper-Tanztage des Hochschulsports im Januar ist geöffnet. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "info": "Die Buchung für die beiden Schnupper-Tanztage des Hochschulsports im Januar ist geöffnet. Buchung online beim Hochschulsport.",
    "geprueft": ""
   },
   {
@@ -2370,7 +2298,7 @@
    "thema": "freizeit",
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/",
    "quelle_text": "",
-   "info": "Restplätze ausgewählter Kurse des Wintersemesterprogramms zum reduzierten Preis. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "info": "Restplätze ausgewählter Kurse des Wintersemesterprogramms zum reduzierten Preis. Buchung online beim Hochschulsport.",
    "geprueft": ""
   },
   {
@@ -2624,7 +2552,7 @@
    "thema": "freizeit",
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
    "quelle_text": "",
-   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport.",
    "geprueft": ""
   },
   {
@@ -2862,7 +2790,7 @@
    "thema": "freizeit",
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
    "quelle_text": "",
-   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport, derzeit nur über das Uni-VPN.",
+   "info": "Schnupper-Tanztag als Ersatz für die abgesagten Kurse der Gymnastikhalle, Stile von House bis Rope Skipping. Buchung online beim Hochschulsport.",
    "geprueft": ""
   },
   {

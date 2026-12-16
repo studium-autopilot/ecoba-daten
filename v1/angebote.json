@@ -1,31 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "angebote": [
-  {
-   "id": "vortrag-136287",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Sicher, resilient und nachhaltig? Wie Wissenschaft „Zukunft“ herstellt",
-   "datum": "2026-12-15",
-   "von": "18:15",
-   "ort": "Hörsaal 21, Kupferbau, Hölderlinstr. 5",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/sicher-resilient-und-nachhaltig-wie-wissenschaft-zukunft-herstellt/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
-  {
-   "id": "vortrag-136353",
-   "kategorie": "vortrag",
-   "reihe": "Studium Generale",
-   "titel": "Initiative Faith in Democracy. Mobilizing faith to defend democracy – Eine Perspektive aus der Praxis",
-   "datum": "2026-12-15",
-   "von": "18:15",
-   "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
-   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/initiative-faith-in-democracy-mobilizing-faith-to-defend-democracy-eine-perspektive-aus-der-praxis/",
-   "gruppe": "studium-generale",
-   "thema": "engagement"
-  },
   {
    "id": "ub-3ea3d73843",
    "kategorie": "ub",
@@ -84,6 +60,18 @@
    "ort": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
    "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/klima-umwelt-und-gesundheit-am-beispiel-der-menschlichen-psyche-planetary-health-forschung-in-tuebingen/",
    "gruppe": "studium-generale",
+   "thema": "engagement"
+  },
+  {
+   "id": "vortrag-140107",
+   "kategorie": "vortrag",
+   "reihe": "Wirtschafts- und Sozialwissenschaftliche Fakultät",
+   "titel": "Rechtsextremismusforschung in Deutschland - Gegenwart und Zukunft",
+   "datum": "2026-12-17",
+   "von": "18:30",
+   "ort": "Universität Tübingen, Alte Aula, Münzgasse 30",
+   "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/rechtsextremismusforschung-in-deutschland-gegenwart-und-zukunft-2/",
+   "gruppe": "wiso-fakultaet",
    "thema": "engagement"
   },
   {
@@ -659,6 +647,18 @@
    "von": "10:00",
    "bis": "12:00",
    "ort": "Schulungsraum B004, Bonatzbau UB",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-263fdebc7f",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-10",
+   "von": "14:00",
+   "bis": "16:00",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
