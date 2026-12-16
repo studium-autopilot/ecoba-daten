@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "module": [
   {
    "code": "B110",
@@ -204,8 +204,8 @@
   {
    "code": "E101",
    "semester": "WS 2026/27",
-   "quelle": "CORE „Die Wirtschaft“; Folien 01–08 nennen Einheiten aus 1–4, 7 und 8; Rest vorläufig",
-   "stand": "2026-12-15",
+   "quelle": "CORE „Die Wirtschaft“; Folien 01–09 nennen Einheiten aus 1–4, 7, 8 und 11; Rest vorläufig",
+   "stand": "2026-12-16",
    "vorlaeufig": true,
    "kapitel": [
     {
@@ -736,7 +736,9 @@
     {
      "nr": "11",
      "titel": "Rent-Seeking, Preissetzung und Marktdynamik",
+     "folien": 9,
      "url": "https://books.core-econ.org/the-economy-v1/book/de/text/11.html",
+     "vorlesung": "2026-12-16",
      "teile": [
       {
        "nr": "11.1",
