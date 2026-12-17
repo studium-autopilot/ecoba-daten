@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "module": [
   {
    "code": "B110",
@@ -976,7 +976,7 @@
    "code": "S100",
    "semester": "WS 2026/27",
    "quelle": "Folien 00 Road Map, S. 2 (Überblick über die Themen); Seiten aus den Folien des Vorjahrs",
-   "stand": "2026-11-26",
+   "stand": "2026-12-17",
    "altklausuren": 11,
    "kapitel": [
     {
@@ -1007,6 +1007,7 @@
      "titel": "Multivariate Funktionen",
      "seiten": 31,
      "folien": 4,
+     "vorlesung": "2026-12-17",
      "in_altklausuren": 7
     },
     {
