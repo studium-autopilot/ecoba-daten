@@ -2085,32 +2085,6 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=66794&periodId=237"
   },
   {
-   "id": "ws-2026-27-e360-vorlesung-1-mo-1400",
-   "code": "E360",
-   "art": "Vorlesung",
-   "titel": "Stata Course: Regression Analysis with Historical Data",
-   "gruppe": "1",
-   "tag": "Mo",
-   "von": "14:00",
-   "bis": "18:00",
-   "ct": false,
-   "rhythmus": "wöchentlich",
-   "zeitraum": {
-    "von": "2026-10-12",
-    "bis": "2026-11-16"
-   },
-   "raum": "PC-Labor (großer Pool) 008 (WiWi Naukler)",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36704&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-09-01T00:00",
-     "ende": "2026-10-04T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-e360-vorlesung-1-20261130-1400",
    "code": "E360",
    "art": "Vorlesung",

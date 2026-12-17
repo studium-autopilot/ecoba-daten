@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-16",
+ "stand": "2026-12-17",
  "gruppen": [
   {
    "id": "fachbereich",
@@ -20,7 +20,7 @@
     {
      "art": "newsletter",
      "status": "geprueft",
-     "zuletzt": "2026-12-16"
+     "zuletzt": "2026-12-17"
     }
    ],
    "webseiten": [
@@ -221,12 +221,12 @@
     {
      "art": "newsletter",
      "status": "geprueft",
-     "zuletzt": "2026-12-16"
+     "zuletzt": "2026-12-17"
     },
     {
      "art": "rundmail",
      "status": "geprueft",
-     "zuletzt": "2026-12-16"
+     "zuletzt": "2026-12-17"
     }
    ],
    "webseiten": [
@@ -345,7 +345,7 @@
     {
      "art": "newsletter",
      "status": "geprueft",
-     "zuletzt": "2026-12-16"
+     "zuletzt": "2026-12-17"
     }
    ],
    "webseiten": [
