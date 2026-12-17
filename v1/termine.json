@@ -2125,7 +2125,7 @@
    "thema": "pflicht",
    "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
    "quelle_text": "",
-   "info": "Die S110-Tutorien pausieren laut Übungsplan des Lehrstuhls schon in der ganzen Woche vor Weihnachten, also auch montags und dienstags vor Beginn der Weihnachtspause.",
+   "info": "Die S110-Tutorien entfallen in der ganzen Woche vor Weihnachten, auch montags und dienstags vor Beginn der Weihnachtspause.",
    "geprueft": ""
   },
   {
@@ -2260,7 +2260,7 @@
    "thema": "pflicht",
    "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
    "quelle_text": "",
-   "info": "Die S110-Tutorien der Montags- und Dienstagsgruppen entfallen laut Alma in der Weihnachtspause; der vorläufige Übungsplan im ILIAS-Kurs hatte sie dort noch vorgesehen.",
+   "info": "Die S110-Tutorien der Montags- und Dienstagsgruppen entfallen in der Weihnachtspause; auch der Übungsplan im ILIAS-Kurs führt die Woche inzwischen als Pause.",
    "geprueft": ""
   },
   {
@@ -2278,6 +2278,22 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Prüfung laut Prüfungsplan der Lehrstühle; Uhrzeit und Form beim Lehrstuhl. Anmeldung in Alma nur vom 07.12.2026 bis 29.12.2026 (eigener Zeitraum).",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-07-ausfall-s110-datenanalyse-keine-tutorien-nach-der-weihnachtspause",
+   "titel": "Ausfall S110 Datenanalyse: keine Tutorien am Donnerstag und Freitag nach der Weihnachtspause",
+   "datum": "2027-01-07",
+   "bis": "2027-01-08",
+   "uhrzeit": "",
+   "ort": "08:15–09:45 und 16:15–17:45 (Do), 10:15–11:45 (Fr) · Tutorien S110",
+   "kategorie": "Lehre",
+   "status": "offiziell",
+   "code": "S110",
+   "thema": "pflicht",
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
+   "quelle_text": "",
+   "info": "Die S110-Tutorien der Donnerstags- und Freitagsgruppen entfallen in der Woche nach der Weihnachtspause. In der Folgewoche geht es mit der Besprechung von Übungsblatt 9 weiter.",
    "geprueft": ""
   },
   {
