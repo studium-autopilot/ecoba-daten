@@ -891,7 +891,7 @@
    "titel": "Funktionen mehrerer Variablen"
   },
   {
-   "sha256": "24e6cf2df9deeb9503f748202da83482cb2b955dedf5d8b2630f295e540fdcd7",
+   "sha256": "10b92b6c1e082dad15a8af49408c919536608384697d13269864e67ef2d1e24b",
    "code": "S100",
    "art": "Folien",
    "nummer": 4,
@@ -910,6 +910,13 @@
    "art": "Folien",
    "nummer": 5,
    "titel": "Komparativ-statische Analyse"
+  },
+  {
+   "sha256": "c8e50b8a4e2f10d09f0cbe1602ee1bd6b6b75e0c99c2adb080d367b13dc303a0",
+   "code": "S100",
+   "art": "Folien",
+   "nummer": 5,
+   "titel": "Komparativ-statische Analyse mit Anmerkungen"
   },
   {
    "sha256": "968e3e7d86797bd6de10fb19f1d953908c6c3c658cae3e4c64204d3194b3e841",
