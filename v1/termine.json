@@ -2092,6 +2092,22 @@
    "geprueft": ""
   },
   {
+   "id": "2026-12-22-uebung-10-e101-vwl-ersatztermine-fuer-die-mittwochsgruppen",
+   "titel": "Übung 10 E101 VWL: Ersatztermine für die Mittwochsgruppen",
+   "datum": "2026-12-22",
+   "bis": "2027-01-07",
+   "uhrzeit": "",
+   "ort": "08:30, 12:15, 16:15 (Di) und 12:15 (Do) · Räume der Dienstags- und Donnerstagsgruppen E101",
+   "kategorie": "Lehre",
+   "status": "offiziell",
+   "code": "E101",
+   "thema": "pflicht",
+   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5736099",
+   "quelle_text": "",
+   "info": "Übung 10 wird nur in den Dienstags- und Donnerstagsgruppen besprochen, die Mittwochsgruppen entfallen wegen der Weihnachtspause. Wer sonst mittwochs geht, kommt ohne Anmeldung in eine dieser Gruppen.",
+   "geprueft": ""
+  },
+  {
    "id": "2026-12-23-weihnachtspause",
    "titel": "Weihnachtspause",
    "datum": "2026-12-23",
@@ -3489,7 +3505,7 @@
    "datum": "2027-02-10",
    "bis": "",
    "uhrzeit": "",
-   "ort": "11:00–12:00 · mehrere Räume, noch nicht bekannt",
+   "ort": "11:00–12:00 · mehrere Räume, Aufteilung nach Nachnamen folgt",
    "kategorie": "Prüfung",
    "status": "offiziell",
    "code": "E101",
@@ -3497,7 +3513,7 @@
    "thema": "pflicht",
    "quelle_url": "",
    "quelle_text": "Prüfungsamt: Prüfungstermine Pflicht- und Profilbildungsmodule WS 2026/27 Haupttermin (PDF, Stand 19.10.2026)",
-   "info": "Klausur im Haupttermin zu E101 Einführung in die VWL, 60 Minuten Multiple Choice ohne Teilpunkte, closed book mit Cheat-Sheet. Anmeldung im Prüfungsanmeldezeitraum in Alma.",
+   "info": "E101-Klausur, 60 Minuten, 30 Multiple-Choice-Fragen ohne Teilpunkte; nur nicht programmierbarer Taschenrechner und handschriftliches A4-Cheat-Sheet. Anmeldung in Alma, Studierendenausweis mitbringen.",
    "geprueft": ""
   },
   {
