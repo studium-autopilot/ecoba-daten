@@ -196,7 +196,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-17"
+   "geprueft": "2026-12-18"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -349,76 +349,6 @@
    "quelle_url": "",
    "quelle_text": "Rundmail des Deutschen Seminars vom 05.11.2026",
    "info": "Gastdozentur des Deutschen Seminars mit vier Abenden aus Lesung, Vorlesung und Musik, auch im Livestream. Eintritt frei ohne Reservierung, am Eröffnungsabend Karten im Foyer.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-17-ausfall-b180-jahresabschluss-vorlesung-entfaellt-aufzeichnung-folgt",
-   "titel": "Ausfall B180 Jahresabschluss: Vorlesung entfällt, Aufzeichnung folgt",
-   "datum": "2026-11-17",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:15–15:45 · Hörsaal 25, Kupferbau (Hölderlinstraße 5)",
-   "kategorie": "Lehre",
-   "status": "offiziell",
-   "code": "B180",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701677",
-   "quelle_text": "",
-   "info": "Die Vorlesung Jahresabschluss entfällt krankheitsbedingt. Der Lehrstuhl stellt sie bis Ende der Woche als Aufzeichnung im ILIAS-Kurs bereit.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-17-b110-bwl-abgabe-tutoriumsblatt-ii-tutorium-do",
-   "titel": "B110 BWL: Abgabe Tutoriumsblatt II (Tutorium Do)",
-   "datum": "2026-11-17",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "bis 12:00 · ILIAS-Kurs B110",
-   "kategorie": "Frist",
-   "status": "geschätzt",
-   "code": "B110",
-   "thema": "pflicht",
-   "fuer": {
-    "art": "Tutorium",
-    "tag": "Do"
-   },
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5701666",
-   "quelle_text": "",
-   "info": "Abgabe der Teamlösung zu Tutoriumsblatt II für einen Bonuspunkt, Frist der Donnerstag-Tutorien. Teamleitung lädt sie als PDF mit Deckblatt in ILIAS hoch.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-17-erasmus-infocafe-spanien-und-portugal",
-   "titel": "Erasmus-Infocafé Spanien und Portugal: Online-Info zum Auslandsstudium 2027/28",
-   "datum": "2026-11-17",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "17:00–18:00 · online (Zoom) · Anmeldung über eveeno",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "stipendien-ausland",
-   "quelle_url": "",
-   "quelle_text": "wiwinews Band 96, Eintrag 2 und 3 (09.10. und 16.10.2026)",
-   "info": "Digitales Erasmus-Infocafé des Fachbereichs zu Austauschplätzen in Spanien und Portugal für 2027/28. Anmeldung über das Online-Formular (eveeno).",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-17-infoveranstaltung-auslandsstudium-erasmus-und-civis-europa",
-   "titel": "Infoveranstaltung Auslandsstudium: Erasmus+ und CIVIS Europa",
-   "datum": "2026-11-17",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "12:00 (s.t.) · online (Zoom), ohne Anmeldung",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "international-office",
-   "thema": "stipendien-ausland",
-   "quelle_url": "https://uni-tuebingen.de/international/studieren-im-ausland/wege-ins-ausland/",
-   "quelle_text": "",
-   "info": "Online-Infoveranstaltung des International Office zum Auslandsstudium mit Erasmus+ und CIVIS in Europa. Teilnahme ohne Anmeldung, Link auf der Seite „Wege ins Ausland“.",
    "geprueft": ""
   },
   {
