@@ -1,27 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-18",
+ "stand": "2026-12-19",
  "angebote": [
-  {
-   "id": "welcome-8ac26022b2",
-   "kategorie": "welcome",
-   "reihe": "Welcome Center (internationale Promovierende und Postdocs)",
-   "titel": "Weihnachtsmarkt Esslingen",
-   "datum": "2026-12-18",
-   "url": "https://uni-tuebingen.de/international/welcome-center/veranstaltungen-freizeit/weihnachtsmarkt-esslingen/",
-   "thema": "freizeit"
-  },
-  {
-   "id": "ub-30f90dc3a5",
-   "kategorie": "ub",
-   "reihe": "Veranstaltungen unserer Partneruniversitäten aus dem „Netzwerk Informations…",
-   "titel": "Zotero für Fortschrittene - Texte auswerten und Wissen organisieren (Veranstaltungen der UB Stuttgart) (nach Anmeldung)",
-   "datum": "2026-12-18",
-   "von": "11:30",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
   {
    "id": "sport-8f9cfbb65d",
    "kategorie": "sport",
