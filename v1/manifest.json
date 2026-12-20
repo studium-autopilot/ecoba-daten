@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "erstellt": "2026-12-20T05:40:50Z",
+ "erstellt": "2026-12-20T23:37:14Z",
  "dateien": {
   "termine.json": {
-   "sha256": "4677292b2ee4a27362e53ffb83449e2071272dde0fac60c377d721ebec543053",
-   "groesse": 212374
+   "sha256": "d411403c743920a6972e208446600a80dc2109eae47295d9943474d2bcc5a1b6",
+   "groesse": 209051
   },
   "semester.json": {
    "sha256": "0e226cdcd2ddff65198acfc49e07500f9636873d819a896a1b6f9b82db569ab3",
@@ -19,8 +19,8 @@
    "groesse": 23284
   },
   "veranstaltungen.json": {
-   "sha256": "496f217ea31b9105a4504f561e8b60bd38e50f545ee1c9acebec883167780db6",
-   "groesse": 79800
+   "sha256": "167db83641fbf69855c980b7f5ed5f33d158d8d3679c85cd208cabe702002c00",
+   "groesse": 78010
   },
   "kapitel.json": {
    "sha256": "4baaf0de9bdecd765acdae5588b9b2555e2048b90cd8d6b95a6b1bc952767701",
@@ -35,7 +35,7 @@
    "groesse": 41906
   },
   "quellen.json": {
-   "sha256": "9ec842a455d7165c7b017995b18afc2998ab21bc3c8561f76740b6299fc2e207",
+   "sha256": "69d578b0adb1eea83cb02dc0e9d30d3e1def1948eddacb130868f575ca27ad3f",
    "groesse": 10726
   }
  },
@@ -49,7 +49,7 @@
   "notiz": "Studium Autopilot gibt es jetzt als App für iPhone, iPad und Mac, für alle Wirtschafts-Studiengänge, bald auch für Windows und Android. In der App tippst du auf Von Obsidian umsteigen."
  },
  "abdeckung": {
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "module": [
    "B110",
    "B180",
