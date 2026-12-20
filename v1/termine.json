@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-17"
+   "geprueft": "2026-12-20"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -74,24 +74,6 @@
    "geprueft": "2026-12-02"
   },
   {
-   "id": "belegfrist-59526-237-20260901",
-   "titel": "Belegfrist Kreativität: Bedingungen – Prozesse – Techniken",
-   "datum": "2026-09-01",
-   "bis": "2026-11-19",
-   "uhrzeit": "",
-   "ort": "Alma",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "ub",
-   "thema": "kurse",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=59526&periodId=237",
-   "quelle_text": "",
-   "info": "",
-   "geprueft": "2026-12-17"
-  },
-  {
    "id": "belegfrist-61966-237-20260901",
    "titel": "Belegfrist LaTeX",
    "datum": "2026-09-01",
@@ -107,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=61966&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-17"
+   "geprueft": "2026-12-20"
   },
   {
    "id": "belegfrist-90647-237-20260901",
@@ -125,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-17"
+   "geprueft": "2026-12-20"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -161,7 +143,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-17"
+   "geprueft": "2026-12-20"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -178,7 +160,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-19"
+   "geprueft": "2026-12-20"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -317,57 +299,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-11-16-tuebinger-poetik-dozentur",
-   "titel": "Tübinger Poetik-Dozentur: Abende mit Literatur und Musik",
-   "datum": "2026-11-16",
-   "bis": "2026-11-19",
-   "uhrzeit": "",
-   "ort": "19:00 · Festsaal bzw. Audimax, Neue Aula (Geschwister-Scholl-Platz)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Deutschen Seminars vom 05.11.2026",
-   "info": "Gastdozentur des Deutschen Seminars mit vier Abenden aus Lesung, Vorlesung und Musik, auch im Livestream. Eintritt frei ohne Reservierung, am Eröffnungsabend Karten im Foyer.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-19-direktorenfuehrung-schloss-hohentuebingen-und-museum-alte-kulturen",
-   "titel": "Direktorenführung: Schloss Hohentübingen und Museum Alte Kulturen",
-   "datum": "2026-11-19",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 15:00 · unteres Schlosstor, Schloss Hohentübingen (Burgsteige 11)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Museums der Universität Tübingen (MUT) vom 16.11.2026",
-   "info": "Rundgang mit dem Leiter des Unimuseums über Schloss Hohentübingen und zu ausgewählten Stücken im Museum Alte Kulturen, rund anderthalb Stunden, für Studierende kostenlos. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-19-online-vortrag-sexuelle-belaestigung-an-hochschulen",
-   "titel": "Online-Vortrag „Sexuelle Belästigung an Hochschulen – was sagt das Recht dazu?“: Rechtslage und Beschwerdeweg",
-   "datum": "2026-11-19",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:00–16:00 · online",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Teams Equity vom 13.11.2026",
-   "info": "Online-Vortrag zu Rechtslage, Schutzpflichten der Hochschule und Beschwerdeverfahren bei sexueller Belästigung. Anmeldung vorab per Mail an das Team Equity.",
-   "geprueft": ""
-  },
-  {
    "id": "2026-11-19-tcp-kurse-abmeldezeitraum-nach-dem-3-belegungszeitraum",
    "titel": "TCP-Kurse: Abmeldezeitraum nach dem 3. Belegungszeitraum",
    "datum": "2026-11-19",
@@ -383,23 +314,6 @@
    "quelle_url": "https://uni-tuebingen.de/studium/studienangebot/ueberfachliche-kompetenzen/transdisciplinary-course-program/bachelor-1/",
    "quelle_text": "",
    "info": "Abmeldezeitraum für zugelassene Kurse des Transdisciplinary Course Program, unentschuldigtes Fehlen sperrt für das Folgesemester. Kurs in Alma abmelden, die Studienleistung dort gesondert.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-19-ub-kurs-kreatives-denken",
-   "titel": "UB-Kurs: Kreatives Denken (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-11-19",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "10:00–11:30 · Schulungsraum im Ammerbau, UB (Wilhelmstraße 32) · Anmeldung über Alma",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "ub",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "quelle_text": "",
-   "info": "Kurs der Universitätsbibliothek zu Techniken kreativen Denkens, etwa zum Finden von Forschungsfragen, mit Übung; zählt als *-Kurs für den TCP-Punkt der UB. Anmeldung über Alma.",
    "geprueft": ""
   },
   {
