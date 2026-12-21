@@ -1,22 +1,16 @@
-# Studium Autopilot – Zentrale Daten (`ecoba-daten`)
+# Studium Autopilot EcoBA – Daten
 
-Offene, stündlich geprüfte JSON-Daten für die App [Studium Autopilot](https://github.com/studium-autopilot/app) an der
-Universität Tübingen: Semestertermine, Fristen, Prüfungsphasen, Fachschafts- und Uni-Veranstaltungen sowie Übungs- und
-Tutoriengruppen.
+Zentrale Daten für [Studium Autopilot EcoBA](https://github.com/studium-autopilot/ecoba): Termine, Fristen, Prüfungsphasen, Semesterdaten sowie Übungs- und Tutoriengruppen für das B.Sc. Economics and Business Administration an der Universität Tübingen.
 
-- Eine Pipeline gleicht öffentliche Quellen der Universität, der Fachbereiche und der Fachschaften stündlich ab;
-  Änderungen werden regelbasiert, auf personenbezogene Daten und per KI geprüft und hier unter `v1/` veröffentlicht.
-- Die App (wie zuvor ihr Vorgänger, die Obsidian-Vorlage [`ecoba`](https://github.com/studium-autopilot/ecoba)) lädt
-  ausschließlich diese JSON-Daten, niemals Programmcode.
-- **Format:** [FORMAT.md](FORMAT.md) beschreibt jede Datei in `v1/` und ändert sich im selben Commit wie die Daten.
-- **Personenbezug:** Namen von Übungs- und Tutoriumsleitungen erscheinen nur in `v1/gruppen.json` und nur, wenn die
-  Universität sie selbst öffentlich nennt (Alma-Vorlesungsverzeichnis, Lehrstuhlseite).
+- Die Daten werden automatisch aus öffentlichen Quellen der Universität, des Fachbereichs und der Fachschaft zusammengestellt, regelbasiert und per KI geprüft und hier veröffentlicht.
+- Das Plugin in der Vorlage lädt nur diese Daten (JSON), nie Programmcode.
+- Format: [FORMAT.md](FORMAT.md) beschreibt jede Datei in `v1/` und ändert sich im selben Commit wie die Daten.
+- Namen von Übungs- und Tutoriumsleitungen stehen nur in `v1/gruppen.json` und nur, wenn die Universität sie selbst öffentlich nennt (Alma-Vorlesungsverzeichnis, Lehrstuhlseite).
 
-**Kein offizielles Angebot der Universität Tübingen. Keine Gewähr – maßgeblich sind Alma, ILIAS, das Prüfungsamt und die
-jeweilige Prüfungsordnung.**
+**Kein offizielles Angebot der Universität Tübingen. Keine Gewähr – maßgeblich sind Alma, das Prüfungsamt und die Prüfungsordnung.**
 
-Fehler gefunden oder ein Name soll entfernt werden? Bitte ein [Issue im App-Repository](https://github.com/studium-autopilot/app/issues)
-öffnen oder an [studiumautopilot@duck.com](mailto:studiumautopilot@duck.com) schreiben — ein Namenseintrag wird sofort
-entfernt.
+Fehler gefunden? Bitte ein Issue in der [Vorlage](https://github.com/studium-autopilot/ecoba/issues) öffnen.
 
-Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) – Philip Walter ([@pdotwalt](https://github.com/pdotwalt))
+Wer nicht genannt werden möchte: bitte ein [Issue im Haupt-Repo](https://github.com/studium-autopilot/ecoba/issues) öffnen. Der Name wird dann sofort entfernt.
+
+Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) – Philip Walter
