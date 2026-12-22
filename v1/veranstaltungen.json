@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-17",
+ "stand": "2026-12-22",
  "veranstaltungen": [
   {
    "id": "ws-2026-27-b110-tutorium-1-di-1000",
@@ -1798,6 +1798,7 @@
    },
    "raum": "Hörsaal 24 (Kupferbau)",
    "ausfall": [
+    "2026-12-22",
     "2026-12-29",
     "2027-01-05"
    ],
@@ -1832,26 +1833,6 @@
    "sprache": "englisch",
    "semester": "WS 2026/27",
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=45468&periodId=237"
-  },
-  {
-   "id": "ws-2026-27-e324-kolloquium-1-20261121-0800",
-   "code": "E324",
-   "art": "Kolloquium",
-   "titel": "Internationale Wirtschaftsorganisationen",
-   "gruppe": "1",
-   "tag": "Sa",
-   "von": "08:00",
-   "bis": "18:00",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-21",
-    "bis": "2026-11-21"
-   },
-   "raum": "Seminarraum E 04 (WiWi Sem Mohl)",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36689&periodId=237"
   },
   {
    "id": "ws-2026-27-e324-kolloquium-1-20261128-0800",
@@ -2576,7 +2557,6 @@
    },
    "raum": "Hörsaal S320 (Hölderlinstraße/Sigwartstraße)",
    "ausfall": [
-    "2026-12-21",
     "2026-12-28",
     "2027-01-04"
    ],

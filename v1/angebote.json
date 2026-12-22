@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "angebote": [
   {
-   "id": "sport-8f9cfbb65d",
+   "id": "sport-fa109b1820",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-21",
+   "datum": "2026-12-22",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
@@ -604,6 +604,19 @@
    "von": "12:30",
    "bis": "14:00",
    "ort": "UB",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-58fbc3d29e",
+   "kategorie": "ub",
+   "reihe": "Publizieren",
+   "titel": "Fragestunde zur Abrechnung von Open-Access-Artikeln für KollegInnen in der Institutsverwaltung oder im Bereichscontroll…",
+   "datum": "2027-02-16",
+   "von": "09:00",
+   "ort": "online",
+   "online": true,
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
