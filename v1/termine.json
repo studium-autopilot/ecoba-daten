@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-20"
+   "geprueft": "2026-12-23"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-20"
+   "geprueft": "2026-12-23"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-20"
+   "geprueft": "2026-12-23"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-23"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -261,24 +261,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-19-tcp-kurse-abmeldezeitraum-nach-dem-3-belegungszeitraum",
-   "titel": "TCP-Kurse: Abmeldezeitraum nach dem 3. Belegungszeitraum",
-   "datum": "2026-11-19",
-   "bis": "2026-11-22",
-   "uhrzeit": "",
-   "ort": "Alma · danach nur in dringenden Fällen Mail an die TCP-Anmeldeverwaltung",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "bereich": "schluesselqualifikation",
-   "gruppe": "tcp",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/studienangebot/ueberfachliche-kompetenzen/transdisciplinary-course-program/bachelor-1/",
-   "quelle_text": "",
-   "info": "Abmeldezeitraum für zugelassene Kurse des Transdisciplinary Course Program, unentschuldigtes Fehlen sperrt für das Folgesemester. Kurs in Alma abmelden, die Studienleistung dort gesondert.",
    "geprueft": ""
   },
   {
@@ -2310,6 +2292,23 @@
    "geprueft": ""
   },
   {
+   "id": "2027-01-21-online-talk-career-service-meet-robotics-englisch",
+   "titel": "Online-Talk Career Service: Meet Robotics (englisch)",
+   "datum": "2027-01-21",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "12:00–13:30 · online",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "career-service",
+   "thema": "karriere",
+   "quelle_url": "https://uni-tuebingen.de/de/73151",
+   "quelle_text": "",
+   "info": "Drei Unternehmen der Robotik- und Technikbranche stellen Einstieg, Arbeitsalltag und Bewerbung vor, Fragen sind möglich. Anmeldung per Online-Formular des Career Service.",
+   "geprueft": ""
+  },
+  {
    "id": "pruefungsplan-ws-2026-27-e323-ht",
    "titel": "Prüfung E323 Firms in the Global Economy",
    "datum": "2027-01-21",
@@ -2531,6 +2530,23 @@
    "geprueft": ""
   },
   {
+   "id": "2027-01-27-online-talk-career-service-refu-elektronik-englisch",
+   "titel": "Online-Talk Career Service: REFU Elektronik (englisch)",
+   "datum": "2027-01-27",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "18:00–19:00 · online",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "career-service",
+   "thema": "karriere",
+   "quelle_url": "https://uni-tuebingen.de/de/73151",
+   "quelle_text": "",
+   "info": "REFU Elektronik stellt Einstiegsmöglichkeiten, Arbeitsalltag und Bewerbung vor, Fragen sind möglich. Anmeldung per Online-Formular des Career Service.",
+   "geprueft": ""
+  },
+  {
    "id": "pruefungsplan-ws-2026-27-ds407-ht",
    "titel": "Prüfung DS407 Practical Deep Learning for Language Processing",
    "datum": "2027-01-27",
@@ -2545,6 +2561,23 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Prüfung laut Prüfungsplan der Lehrstühle; Uhrzeit und Form beim Lehrstuhl. Anmeldung in Alma im Prüfungsanmeldezeitraum.",
+   "geprueft": ""
+  },
+  {
+   "id": "pruefungsplan-ws-2026-27-b350-ht",
+   "titel": "Prüfung B350 Grundlagen der Besteuerung",
+   "datum": "2027-01-28",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "16:00–17:00",
+   "kategorie": "Prüfung",
+   "status": "offiziell",
+   "code": "B350",
+   "gruppe": "pruefungsamt",
+   "thema": "pflicht",
+   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
+   "quelle_text": "",
+   "info": "Prüfung laut Prüfungsplan des Prüfungsamts. Anmeldung in Alma im Prüfungsanmeldezeitraum.",
    "geprueft": ""
   },
   {
@@ -3103,23 +3136,6 @@
    "gruppe": "pruefungsamt",
    "thema": "pflicht",
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-pflicht-und-profilbildungsmodule/",
-   "quelle_text": "",
-   "info": "Prüfung laut Prüfungsplan des Prüfungsamts. Anmeldung in Alma im Prüfungsanmeldezeitraum.",
-   "geprueft": ""
-  },
-  {
-   "id": "pruefungsplan-ws-2026-27-b350-ht",
-   "titel": "Prüfung B350 Grundlagen der Besteuerung",
-   "datum": "2027-02-09",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "08:00–09:00",
-   "kategorie": "Prüfung",
-   "status": "offiziell",
-   "code": "B350",
-   "gruppe": "pruefungsamt",
-   "thema": "pflicht",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Prüfung laut Prüfungsplan des Prüfungsamts. Anmeldung in Alma im Prüfungsanmeldezeitraum.",
    "geprueft": ""
@@ -4586,6 +4602,23 @@
    "quelle_url": "https://uni-tuebingen.de/studium/studienorganisation/semester-und-studienplanung/semestertermine/semestertermine-bis-2029/",
    "quelle_text": "",
    "info": "Erster Vorlesungstag des Sommersemesters laut den Semesterterminen der Universität.",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-05-04-career-day-der-uni-tuebingen",
+   "titel": "Career Day der Uni Tübingen",
+   "datum": "2027-05-04",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "11:00–17:00 · Paul Horn-Arena (Europastraße 50)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "career-service",
+   "thema": "karriere",
+   "quelle_url": "https://uni-tuebingen.de/de/40133",
+   "quelle_text": "",
+   "info": "Kostenfreie Karrieremesse des Career Service für Studierende und Absolvent:innen aller Fachrichtungen. Weitere Informationen folgen im Frühjahr.",
    "geprueft": ""
   },
   {

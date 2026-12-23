@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "angebote": [
   {
-   "id": "sport-fa109b1820",
+   "id": "sport-0b8b65d777",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-22",
+   "datum": "2026-12-23",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
@@ -59,6 +59,17 @@
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
+  },
+  {
+   "id": "sport-030d269351",
+   "kategorie": "sport",
+   "reihe": "Hochschulsport",
+   "titel": "Anmeldestart: Weihnachtspause / Restplätze",
+   "datum": "2027-01-04",
+   "von": "17:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit"
   },
   {
    "id": "ub-773d1f0626",
@@ -211,6 +222,16 @@
    "thema": "kurse"
   },
   {
+   "id": "sport-36a03eb11a",
+   "kategorie": "sport",
+   "reihe": "Hochschulsport",
+   "titel": "Tanztage 2027",
+   "datum": "2027-01-16",
+   "url": "https://buchung.hsp.uni-tuebingen.de/angebote/aktueller_zeitraum/_Tanztag_16_01_2027.html",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit"
+  },
+  {
    "id": "vortrag-136260",
    "kategorie": "vortrag",
    "reihe": "Studium Generale",
@@ -333,6 +354,16 @@
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
+  },
+  {
+   "id": "sport-156fc1ffaf",
+   "kategorie": "sport",
+   "reihe": "Hochschulsport",
+   "titel": "Tanztage 2027",
+   "datum": "2027-01-23",
+   "url": "https://buchung.hsp.uni-tuebingen.de/angebote/aktueller_zeitraum/_Tanztag_23_01_2027.html",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit"
   },
   {
    "id": "vortrag-136263",
@@ -617,6 +648,32 @@
    "von": "09:00",
    "ort": "online",
    "online": true,
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-10ebd5c93d",
+   "kategorie": "ub",
+   "reihe": "Publizieren",
+   "titel": "Publizieren in Verlagszeitschriften",
+   "datum": "2027-02-17",
+   "von": "11:30",
+   "bis": "13:00",
+   "ort": "online",
+   "online": true,
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-cfeffd926e",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-17",
+   "von": "14:00",
+   "bis": "16:00",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
