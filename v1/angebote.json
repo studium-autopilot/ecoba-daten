@@ -1,28 +1,16 @@
 {
  "schema": 1,
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "angebote": [
   {
-   "id": "sport-0b8b65d777",
+   "id": "sport-c538ee4cca",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-23",
+   "datum": "2026-12-24",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
-  },
-  {
-   "id": "ub-0bc9da45ce",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-23",
-   "von": "14:00",
-   "bis": "16:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
   },
   {
    "id": "ub-7c808438e8",
@@ -674,6 +662,18 @@
    "datum": "2027-02-17",
    "von": "14:00",
    "bis": "16:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-60ec387d97",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-18",
+   "von": "13:00",
+   "bis": "15:00",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"

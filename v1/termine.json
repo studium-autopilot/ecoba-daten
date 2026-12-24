@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-24"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -261,57 +261,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-23-anmeldefrist-steuern-verstehen-rwt",
-   "titel": "Anmeldefrist Steuern verstehen (RWT)",
-   "datum": "2026-11-23",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "Online-Formular",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Flyer „Veranstaltungen Wintersemester 2026/27“ der WiSo-Fakultät; Veranstaltungsseite Fachbereich Wirtschaftswissenschaft (abgerufen 12.10.2026)",
-   "info": "Anmeldeschluss für den Vortrag „Steuern verstehen – clever fürs Studium sparen“ der Kanzlei RWT. Anmeldung per Online-Formular.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-23-fachschaftssitzung",
-   "titel": "Fachschaftssitzung",
-   "datum": "2026-11-23",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 20:15 · Mohlstraße 36, Raum E02",
-   "kategorie": "Fachschaft",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachschaft",
-   "thema": "engagement",
-   "quelle_url": "https://www.ffwtuebingen.de/",
-   "quelle_text": "",
-   "info": "Wöchentliche offene Sitzung der Fachschaft Wirtschaftswissenschaft. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-23-hochschulsport-anmeldestart-kurse-in-der-gymnastikhalle",
-   "titel": "Hochschulsport: Anmeldestart Kurse in der Gymnastikhalle (abgesagt)",
-   "datum": "2026-11-23",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 17:00 · online",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/",
-   "quelle_text": "",
-   "info": "Die Hochschulsportkurse in der Gymnastikhalle sind wegen der andauernden Bauarbeiten für das laufende Semester abgesagt; die geplante Anmeldung entfällt.",
    "geprueft": ""
   },
   {
@@ -1832,6 +1781,23 @@
    "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/termine/",
    "quelle_text": "",
    "info": "Anmeldezeitraum für die Intensivsprachkurse des Fremdsprachenzentrums in der vorlesungsfreien Zeit, anrechenbar als Schlüsselqualifikation. Anmeldung in Alma.",
+   "geprueft": ""
+  },
+  {
+   "id": "2026-12-31-b110-bwl-abgabe-im-tutorium",
+   "titel": "B110 BWL: nächste Abgabe in ILIAS",
+   "datum": "2026-12-31",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "ILIAS-Kurs B110",
+   "kategorie": "Frist",
+   "status": "geschätzt",
+   "code": "B110",
+   "thema": "pflicht",
+   "inoffiziell": true,
+   "quelle_url": "",
+   "quelle_text": "inoffiziell (Hinweis aus dem Jahrgang), nicht offiziell bestätigt",
+   "info": "Abgabefrist laut Hinweis aus dem Jahrgang, nicht offiziell bestätigt; er nennt nur den Tag, der Monat ist abgeleitet. Vorher im Abgabeordner des ILIAS-Kurses nachsehen.",
    "geprueft": ""
   },
   {
