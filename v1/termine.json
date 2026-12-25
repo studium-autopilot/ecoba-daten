@@ -107,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-24"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -278,40 +278,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/newsfullview-aktuelles/article/mental-health-days-2026/",
    "quelle_text": "",
    "info": "Aktionstage der Uni zu mentaler Gesundheit mit Workshops, Vorträgen und Beratungen, Auftakt mit Keynote und Infobörse. Kostenlos, Anmeldung je Angebot, beim Auftakt erwünscht (Plätze begrenzt).",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-24-infoveranstaltung-auslandsstudium-afrika",
-   "titel": "Infoveranstaltung Auslandsstudium: Afrika",
-   "datum": "2026-11-24",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "12:00 (s.t.) · online (Zoom) · Anmeldung über das Formular des International Office",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "international-office",
-   "thema": "stipendien-ausland",
-   "quelle_url": "https://uni-tuebingen.de/international/studieren-im-ausland/wege-ins-ausland/",
-   "quelle_text": "",
-   "info": "Online-Infoveranstaltung des International Office zu Austauschplätzen an Partneruniversitäten in Afrika. Anmeldung über das Formular auf der Seite „Wege ins Ausland“.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-24-sustainability-lecture-und-nachhaltigkeitspreise",
-   "titel": "Sustainability Lecture: Festvortrag und Verleihung der Nachhaltigkeitspreise",
-   "datum": "2026-11-24",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 18:00 · Alte Aula (Münzgasse 30), auch per Zoom",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "https://uni-tuebingen.de/de/35885",
-   "quelle_text": "",
-   "info": "Festvortrag zu Biodiversität, Klimawandel und Gerechtigkeit in Städten, dazu Verleihung der Nachhaltigkeitspreise für Abschlussarbeiten. Teilnahme ohne Anmeldung, auch per Zoom.",
    "geprueft": ""
   },
   {
@@ -1919,6 +1885,23 @@
    "geprueft": ""
   },
   {
+   "id": "2027-01-08-internationales-sprachencafe-in-der-ub",
+   "titel": "Internationales Sprachencafé in der UB",
+   "datum": "2027-01-08",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–15:30 · Universitätsbibliothek (Wilhelmstraße 32), Foyer (Eingangsbereich links)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fremdsprachen",
+   "thema": "kurse",
+   "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/sprachen-kurskonzepte/sprachencafes/",
+   "quelle_text": "",
+   "info": "Offenes Sprachencafé der Abteilung Deutsch als Fremdsprache und des Fremdsprachenzentrums mit Gesprächsgruppen in mehreren Sprachen. Teilnahme ohne Anmeldung, kostenlos.",
+   "geprueft": ""
+  },
+  {
    "id": "2027-01-08-workshop-critical-thinking-englisch",
    "titel": "Workshop „Critical thinking“: kritisch denken und argumentieren (englisch)",
    "datum": "2027-01-08",
@@ -2993,7 +2976,7 @@
    "datum": "2027-02-06",
    "bis": "",
    "uhrzeit": "",
-   "ort": "10:00–11:30",
+   "ort": "10:00–11:30 · Raum folgt",
    "kategorie": "Prüfung",
    "status": "offiziell",
    "code": "B110",

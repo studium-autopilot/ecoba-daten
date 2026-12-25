@@ -1,28 +1,16 @@
 {
  "schema": 1,
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "angebote": [
   {
-   "id": "sport-c538ee4cca",
+   "id": "sport-f39a634184",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-24",
+   "datum": "2026-12-25",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
-  },
-  {
-   "id": "ub-7c808438e8",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-24",
-   "von": "13:00",
-   "bis": "15:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
   },
   {
    "id": "ub-2f94db0697",
@@ -674,6 +662,18 @@
    "datum": "2027-02-18",
    "von": "13:00",
    "bis": "15:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-26e1c5f36e",
+   "kategorie": "ub",
+   "reihe": "ZOERR-Einführungen und Open Educational Resources (OER)",
+   "titel": "Schulungs- und Lernmaterialien als offene Materialien gestalten: Tipps und Tools (nach Anmeldung)",
+   "datum": "2027-02-19",
+   "von": "10:00",
+   "bis": "11:30",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
