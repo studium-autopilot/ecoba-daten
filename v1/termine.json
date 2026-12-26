@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-25"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -278,40 +278,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/newsfullview-aktuelles/article/mental-health-days-2026/",
    "quelle_text": "",
    "info": "Aktionstage der Uni zu mentaler Gesundheit mit Workshops, Vorträgen und Beratungen, Auftakt mit Keynote und Infobörse. Kostenlos, Anmeldung je Angebot, beim Auftakt erwünscht (Plätze begrenzt).",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-25-offene-lernwerkstatt-lernen-in-intervallen",
-   "titel": "Offene Lernwerkstatt „Lernen in Intervallen“ (Reihe Studieren mit Plan der Studienberatung)",
-   "datum": "2026-11-25",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:00–18:30 · Historischer Lesesaal im Bonatzbau, Universitätsbibliothek (Wilhelmstraße 32)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "studienberatung",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/beratung-und-info/zentrale-studienberatung/angebote-fuer-studierende/studieren-mit-plan/lernwerkstatt-lernen-in-intervallen/",
-   "quelle_text": "",
-   "info": "Offene Lernwerkstatt der Zentralen Studienberatung und des Schreibzentrums zum Lernen in 25-Minuten-Intervallen mit Schreibberatung. Teilnahme ohne Anmeldung, eigenes Lernmaterial mitbringen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-25-walk-reset-kurze-pause-an-der-frischen-luft",
-   "titel": "Walk&Reset: kurze Pause an der frischen Luft",
-   "datum": "2026-11-25",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:00–14:40 · Treffpunkt vor dem Haupteingang der Universitätsbibliothek (Wilhelmstraße 32)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
-   "quelle_text": "",
-   "info": "Kurzer gemeinsamer Spaziergang als Lernpause, von Studierenden für Studierende. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {

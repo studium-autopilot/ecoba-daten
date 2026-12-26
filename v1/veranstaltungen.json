@@ -1002,33 +1002,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-b322-seminar-1-20261125-1000",
-   "code": "B322",
-   "art": "Seminar",
-   "titel": "Bachelor Thesis Seminar on Marketing",
-   "gruppe": "1",
-   "tag": "Mi",
-   "von": "10:00",
-   "bis": "14:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-25",
-    "bis": "2026-11-25"
-   },
-   "raum": "Konferenzraum 209 (WiWi Sem Mohl)",
-   "bemerkung": "Research Plan Presentation",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36341&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-11T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-b322-seminar-1-20270122-0800",
    "code": "B322",
    "art": "Seminar",
