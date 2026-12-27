@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-26"
+   "geprueft": "2026-12-27"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -230,23 +230,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-11-01-studi-dinner-anmeldung-teams-freiwillig",
-   "titel": "Studi-Dinner-Anmeldung: Teams (freiwillig)",
-   "datum": "2026-11-01",
-   "bis": "2026-11-26",
-   "uhrzeit": "",
-   "ort": "Anmeldeplattform spinfood",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/studi-dinner/",
-   "quelle_text": "",
-   "info": "Hauptanmeldung für Zweierteams zum Studi-Dinner. Anmeldung über die Plattform spinfood, verlinkt auf der Seite des Hochschulsports; Abmeldung bis zum Ende dieses Zeitraums.",
-   "geprueft": ""
-  },
-  {
    "id": "pruefungsplan-ws-2026-27-b400-ht-anmeldung",
    "titel": "Prüfungsanmeldung B400 Advanced Corporate Finance",
    "datum": "2026-11-01",
@@ -295,58 +278,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-26-meet-the-big-players-8-unternehmen-8-chancen",
-   "titel": "Meet the Big Players: 8 Unternehmen, 8 Chancen",
-   "datum": "2026-11-26",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "15:30–19:00 · Ort folgt · Anmeldung bis 15.11.",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "karriere",
-   "quelle_url": "",
-   "quelle_text": "Flyer „Veranstaltungen Wintersemester 2026/27“ der WiSo-Fakultät; Veranstaltungsseite Fachbereich Wirtschaftswissenschaft (abgerufen 12.10.2026)",
-   "info": "Karrieremesse in Kleingruppen mit acht Unternehmen, an jeder Station eine kleine Aufgabe, dazu kostenloser CV-Check. Anmeldung per Online-Formular mit Lebenslauf und Transcript.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-26-tcp-kurse-freie-plaetze-nach-dem-3-belegungszeitraum-freiwillig",
-   "titel": "TCP-Kurse: Belegung freier Plätze nach dem 3. Belegungszeitraum (freiwillig)",
-   "datum": "2026-11-26",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "bis 8 Tage vor Kursbeginn (erste Kurse ab 04.12.) · Mail an die TCP-Anmeldeverwaltung",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "bereich": "schluesselqualifikation",
-   "gruppe": "tcp",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/studienangebot/ueberfachliche-kompetenzen/transdisciplinary-course-program/bachelor-1/",
-   "quelle_text": "",
-   "info": "In Kursen des Transdisciplinary Course Program sind nach dem 3. Belegungszeitraum noch Plätze frei. Anmeldung per Mail an die TCP-Anmeldeverwaltung bis 8 Tage vor Kursbeginn.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-26-vortrag-studieren-mit-ad-h-s",
-   "titel": "Vortrag „AD(H)S als eine Variante der Norm“: Studieren mit AD(H)S",
-   "datum": "2026-11-26",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "13:30–15:00 · online",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "studienberatung",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/de/210166",
-   "quelle_text": "",
-   "info": "Gastvortrag der Zentralen Studienberatung zu AD(H)S im Studium mit Strategien für Lernen und Prüfungen. Ohne Anmeldung, Zugangsdaten nach dem Login im Intranet der Uni.",
    "geprueft": ""
   },
   {
