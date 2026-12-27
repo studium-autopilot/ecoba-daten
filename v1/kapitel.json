@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-17",
+ "stand": "2026-12-27",
  "module": [
   {
    "code": "B110",
@@ -1045,7 +1045,7 @@
    "code": "S110",
    "semester": "WS 2026/27",
    "quelle": "Folien Explorative Datenanalyse, S. 16 (Gliederung); eine PDF für alle Teile",
-   "stand": "2026-11-24",
+   "stand": "2026-12-27",
    "kapitel": [
     {
      "nr": "E",
@@ -1079,7 +1079,8 @@
      "nr": "IV",
      "titel": "Regressionsanalyse",
      "seiten": 17,
-     "folien": 1
+     "folien": 1,
+     "vorlesung": "2026-12-21"
     },
     {
      "nr": "V",
