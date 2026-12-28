@@ -107,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-25"
+   "geprueft": "2026-12-28"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-27"
+   "geprueft": "2026-12-28"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -278,72 +278,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-27-ausfall-s110-datenanalyse-data-science-lab-nur-als-aufzeichnung",
-   "titel": "Ausfall S110 Datenanalyse: Data Science Lab nur als Aufzeichnung",
-   "datum": "2026-11-27",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:15–15:45 · online (Zoom)",
-   "kategorie": "Lehre",
-   "status": "offiziell",
-   "code": "S110",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5739006",
-   "quelle_text": "",
-   "info": "Das Data Science Lab zur Explorativen Datenanalyse findet nicht live per Zoom statt, sondern wird aufgezeichnet. Die Aufzeichnung kommt gegen Ende der Woche in den ILIAS-Kurs.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-27-internationales-sprachencafe-in-der-ub",
-   "titel": "Internationales Sprachencafé in der UB",
-   "datum": "2026-11-27",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "14:00–15:30 · Universitätsbibliothek (Wilhelmstraße 32), Foyer (Eingangsbereich links)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fremdsprachen",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/sprachen-kurskonzepte/sprachencafes/",
-   "quelle_text": "",
-   "info": "Offenes Sprachencafé der Abteilung Deutsch als Fremdsprache und des Fremdsprachenzentrums mit Gesprächsgruppen in mehreren Sprachen. Teilnahme ohne Anmeldung, kostenlos.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-27-walk-talk-spaziergang-zum-kennenlernen",
-   "titel": "Walk&Talk: Spaziergang zum Kennenlernen",
-   "datum": "2026-11-27",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "15:00–16:30 · Treffpunkt am Taubenhaus (Neckarinsel)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
-   "quelle_text": "",
-   "info": "Offener Spaziergang von Studierenden für Studierende zum Kennenlernen und Reden, auf Wunsch auch vertraulich mit studentischen Ansprechpersonen. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-27-zwischentest-1-s100-mathe-nachholtermin",
-   "titel": "Zwischentest 1 S100 Mathe: Nachholtermin",
-   "datum": "2026-11-27",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "09:00–22:00 · ILIAS-Kurs S100 Zwischentests (online)",
-   "kategorie": "Prüfung",
-   "status": "offiziell",
-   "code": "S100",
-   "thema": "pflicht",
-   "quelle_url": "https://ovidius.uni-tuebingen.de/goto.php/crs/5728250",
-   "quelle_text": "",
-   "info": "Nachholtermin des freiwilligen 1. Zwischentests in S100, gewertet nur ohne Teilnahme am ersten Termin oder nach Absprache. Zugriff auf ILIAS nur über eduroam oder das Uni-VPN.",
    "geprueft": ""
   },
   {
@@ -1847,6 +1781,23 @@
    "quelle_url": "",
    "quelle_text": "Stiftung der Deutschen Wirtschaft: Seite „Bewerbung Studienstipendien“ (abgerufen 24.10.2026)",
    "info": "Studienstipendium der sdw für das Erststudium in Vollzeit: 300 € im Monat unabhängig vom Elterneinkommen, dazu ein Grundstipendium nach BAföG-Regeln. Auswahlgespräche im Herbst 2027.",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-11-fachschaftssitzung",
+   "titel": "Fachschaftssitzung",
+   "datum": "2027-01-11",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "ab 20:15 · Mohlstraße 36, Raum E02",
+   "kategorie": "Fachschaft",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fachschaft",
+   "thema": "engagement",
+   "quelle_url": "https://www.ffwtuebingen.de/",
+   "quelle_text": "",
+   "info": "Wöchentliche offene Sitzung der Fachschaft Wirtschaftswissenschaft. Teilnahme ohne Anmeldung.",
    "geprueft": ""
   },
   {

@@ -1199,27 +1199,6 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44150&periodId=237"
   },
   {
-   "id": "ws-2026-27-b351-vorlesung-1-20261127-1415",
-   "code": "B351",
-   "art": "Vorlesung",
-   "titel": "Steuerliches Rechnungswesen",
-   "gruppe": "1",
-   "tag": "Fr",
-   "von": "14:15",
-   "bis": "17:45",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-27",
-    "bis": "2026-11-27"
-   },
-   "raum": "Seminarraum 331 (WiWi Sem Mohl)",
-   "bemerkung": "Übung",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=44150&periodId=237"
-  },
-  {
    "id": "ws-2026-27-b351-vorlesung-1-20261204-1415",
    "code": "B351",
    "art": "Vorlesung",
