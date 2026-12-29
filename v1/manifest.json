@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "erstellt": "2026-12-29T19:37:14Z",
+ "erstellt": "2026-12-29T20:39:33Z",
  "dateien": {
   "termine.json": {
-   "sha256": "b75b9f097945ae3aff57716304d264fd870345c7c496f044ff1ac04a5bea2bbc",
-   "groesse": 199686
+   "sha256": "333612ca2e4ebaffd48841353ea03df45fb6f3db3defce42b30e7685ce415825",
+   "groesse": 212986
   },
   "semester.json": {
    "sha256": "0e226cdcd2ddff65198acfc49e07500f9636873d819a896a1b6f9b82db569ab3",
@@ -35,8 +35,8 @@
    "groesse": 42084
   },
   "quellen.json": {
-   "sha256": "e68c48cd5b47f5f03911fcf480463d8c3ef27b97672bf051c452744857e1a799",
-   "groesse": 10726
+   "sha256": "dc185cdf2d256ac64a18acb58d2b8c58ebf2b9a4cfb10d256042edd1e965e85f",
+   "groesse": 18308
   }
  },
  "plugin_aktuell": "0.8.7",

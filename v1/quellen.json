@@ -478,6 +478,240 @@
      "titel": "Startseite"
     }
    ]
+  },
+  {
+   "id": "pruefungsamt-anglistik",
+   "name": "Prüfungen: Anglistik und Amerikanistik",
+   "art": "uni",
+   "fachbereich": "anglistik",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/neuphilologie/englisches-seminar/study/help-and-advice/dates-and-deadlines/",
+     "titel": "Dates and Deadlines"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-geschichte",
+   "name": "Prüfungen: Geschichte",
+   "art": "uni",
+   "fachbereich": "geschichte",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/geschichtswissenschaft/studium/pruefungsangelegenheiten/",
+     "titel": "Prüfungsangelegenheiten"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-philosophie",
+   "name": "Prüfungen: Philosophie",
+   "art": "uni",
+   "fachbereich": "philosophie",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/philosophie-rhetorik-medien/philosophisches-seminar/studium/",
+     "titel": "Studium"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-politikwissenschaft",
+   "name": "Prüfungen: Politikwissenschaft",
+   "art": "uni",
+   "fachbereich": "politikwissenschaft",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-sozialwissenschaften/politikwissenschaft/",
+     "titel": "Politikwissenschaft beim Prüfungsamt"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-medienwissenschaft",
+   "name": "Prüfungen: Medienwissenschaft",
+   "art": "uni",
+   "fachbereich": "medienwissenschaft",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/philosophie-rhetorik-medien/institut-fuer-medienwissenschaft/aktuelles/",
+     "titel": "Aktuelles"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-romanistik",
+   "name": "Prüfungen: Romanistik",
+   "art": "uni",
+   "fachbereich": "romanistik",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/neuphilologie/romanisches-seminar/studium/anmeldungen/",
+     "titel": "Anmeldungen"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-sportwissenschaft",
+   "name": "Prüfungen: Sport",
+   "art": "uni",
+   "fachbereich": "sportwissenschaft",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/fachbereich-sozialwissenschaften/sportwissenschaft/studium/",
+     "titel": "Studium"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-sprachwissenschaft",
+   "name": "Prüfungen: Sprachwissenschaft",
+   "art": "uni",
+   "fachbereich": "sprachwissenschaft",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/neuphilologie/seminar-fuer-sprachwissenschaft/studium-lehre/studiengaenge/faq/fragen-zu-iscl/",
+     "titel": "Fragen zum Studium"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-rhetorik",
+   "name": "Prüfungen: Rhetorik",
+   "art": "uni",
+   "fachbereich": "rhetorik",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/philosophie-rhetorik-medien/seminar-fuer-allgemeine-rhetorik/studium/bachelor/faq-zum-bachelor/",
+     "titel": "FAQ zum Bachelor"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-koreanistik",
+   "name": "Prüfungen: Koreanistik",
+   "art": "uni",
+   "fachbereich": "koreanistik",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/asien-orient-wissenschaften/koreanistik/studium/informationen-zum-studium/",
+     "titel": "Informationen zum Studium"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-kunstgeschichte",
+   "name": "Prüfungen: Kunstgeschichte",
+   "art": "uni",
+   "fachbereich": "kunstgeschichte",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/altertums-und-kunstwissenschaften/kunsthistorisches-institut/institut/newsfullview-institut/article/pruefungsanmeldezeitraum-alma/",
+     "titel": "Prüfungsanmeldezeitraum"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-ethnologie",
+   "name": "Prüfungen: Ethnologie",
+   "art": "uni",
+   "fachbereich": "ethnologie",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/asien-orient-wissenschaften/ethnologie/aktuelles/",
+     "titel": "Aktuelles"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-ufg",
+   "name": "Prüfungen: Ur- und Frühgeschichte",
+   "art": "uni",
+   "fachbereich": "ufg",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/altertums-und-kunstwissenschaften/ur-und-fruehgeschichte-und-archaeologie-des-mittelalters/institut/",
+     "titel": "Institut"
+    },
+    {
+     "url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/",
+     "titel": "Zentrales Prüfungsamt"
+    }
+   ]
+  },
+  {
+   "id": "pruefungsamt-psychologie",
+   "name": "Prüfungen: Psychologie",
+   "art": "uni",
+   "fachbereich": "psychologie",
+   "kanaele": [],
+   "webseiten": [
+    {
+     "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/psychologie/studium/im-studium/klausuren/",
+     "titel": "Klausuren"
+    }
+   ]
   }
  ]
 }

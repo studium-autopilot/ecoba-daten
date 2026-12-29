@@ -138,7 +138,7 @@ kann die Signatur trotzdem nicht fälschen.
 | Feld | Pflicht | Regel |
 |---|---|---|
 | `id` | ja | `^[a-z0-9]([a-z0-9-]{0,78}[a-z0-9])?$`, stabil (siehe id-Regel), eindeutig. Doppelte id: der erste Eintrag gilt, jeder weitere wird verworfen. |
-| `titel` | ja | 1–120 Zeichen, eine Zeile. **Abgelehnt** (Eintrag verworfen) bei HTML (`<b>`, `<script` …), spitzen, eckigen oder geschweiften Klammern, senkrechtem Strich, Backslash, Backticks, `<%`/`%>`, `obsidian://`, `javascript:`, Zeilenumbruch. Wird Dateiname und Überschrift. |
+| `titel` | ja | 1–120 Zeichen, eine Zeile. **Abgelehnt** (Eintrag verworfen) bei HTML (`<b>`, `<script` …), spitzen, eckigen oder geschweiften Klammern, senkrechtem Strich, Backslash, Backticks, `<%`/`%>`, `obsidian://`, `javascript:`, Zeilenumbruch (Ausnahme: „Termine anderer Fachbereiche“ unten). Wird Dateiname und Überschrift. |
 | `datum` | ja | `JJJJ-MM-TT`, echtes Kalenderdatum, 2020-01-01 bis 2040-12-31 |
 | `bis` | nein | leer oder Datum ≥ `datum`, höchstens 400 Tage danach (gleich `datum` = eintägig) |
 | `uhrzeit` | nein | leer, `HH:MM` oder `HH:MM–HH:MM` (auch `-`). Das Plugin schreibt sie vor den Ort („12:00–13:30 · Raum folgt“), weil Agenda und Kalender die Zeit im Ort suchen. Steht die Zeit schon im `ort`, bleibt `uhrzeit` leer. |
@@ -156,6 +156,12 @@ kann die Signatur trotzdem nicht fälschen.
 | `quelle_text` | nein | ≤ 200 Zeichen, reiner Text. Für Quellen ohne öffentliche Adresse (Rundmail an alle, PDF, Folie). Wird nur gezeigt, wenn `quelle_url` leer ist. |
 | `info` | nein | ≤ 200 Zeichen, reiner Text **für alle** (nie der Notiztext aus dem Tresor des Autors) |
 | `geprueft` | nein | ISO-Datum oder -Zeit der letzten Prüfung durch den Abgleich; die Notiz zeigt „geprüft am TT.MM.JJJJ“ |
+
+**Termine anderer Fachbereiche** (seit 29.12.2026): Termine einer Gruppe, deren `fachbereich` in `quellen.json` nicht `wiwi` ist,
+gelten nur Studierenden dieses Fachbereichs. Sie kommen ohne `code` und ohne `thema`, und im `titel` steht statt des ersten
+Leerzeichens ein Zeilenumbruch (`\n`). Das ist Absicht: Leser, die `fachbereich` auswerten (die App ab 1.0.10), machen daraus wieder
+ein Leerzeichen; das Obsidian-Plugin zeigt sonst jeden Termin ohne `code` allen und lässt diese Termine so einzeln weg. Wer
+`fachbereich` nicht auswertet, soll sie nicht zeigen.
 
 **Erzeugte Belegfristen** (seit 17.11.2026): Hat eine Veranstaltung des laufenden oder nächsten Semesters in Alma eine
 Belegfrist, aber keine Serie in `veranstaltungen.json` (ihre Termine sind noch nicht geplant), kommt jede Frist, die noch nicht
@@ -519,6 +525,7 @@ Webseiten. Keine Konto-Namen, keine Postfächer, keine Personen; Links nur zu de
 | `id` | ja | Form wie bei Terminen, eindeutig und **für immer stabil**: Die App merkt sich gefolgte Gruppen an der `id`, Termine und Angebote nennen sie in `gruppe` |
 | `name` | ja | 1–60 Zeichen, reiner Text (abgelehnt wie `titel`) |
 | `art` | ja | `fachbereich`, `fachschaft`, `initiative`, `uni` oder `stiftung` |
+| `fachbereich` | nein | seit 29.12.2026. Fachbereich, dessen Studierende die Gruppe betrifft (Form wie `id`, z. B. `geschichte`, `politikwissenschaft`; die Ids sind die der App). Die App folgt der Gruppe dann nur für diese Studierenden von selbst. Fehlt es, gilt die Gruppe wie bisher |
 | `kanaele` | ja | Liste, jede `art` höchstens einmal; leer = der Abgleich liest die Gruppe noch nicht (die App bietet „Quelle fehlt“ an) |
 | `kanaele[].art` | ja | `web`, `instagram`, `newsletter` oder `rundmail` |
 | `kanaele[].status` | ja | `geprueft`: jede Quelle des Kanals wurde in den letzten drei Tagen erfolgreich gelesen, und der Abgleich zählt den Abruf nicht als gestört · `bald`: geplant, noch nicht gelesen (Instagram ohne Zugang) · `gestoert`: sonst |
@@ -542,7 +549,7 @@ als Ganzes; veröffentlicht wird die Adresse auf der eigenen Domain. Antwortet s
 Abrufe ohne Browser), 429 oder 5xx, bleibt sie, solange sie in den drei Tagen davor bestanden hat.
 
 Ungültige Gruppen werden **einzeln** verworfen, unbekannte Felder ignoriert. Eine ungültige Webseite fällt allein weg, die
-Gruppe bleibt. Apps vor dem 20.11.2026 kennen `webseiten` nicht und ignorieren es (wie jedes unbekannte Feld).
+Gruppe bleibt. Apps vor dem 20.11.2026 kennen `webseiten` nicht und ignorieren es (wie jedes unbekannte Feld). Ebenso Apps vor 1.0.10 das Feld `fachbereich`.
 
 ## kapitel.json
 
