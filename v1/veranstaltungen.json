@@ -1765,26 +1765,6 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=45468&periodId=237"
   },
   {
-   "id": "ws-2026-27-e324-kolloquium-1-20261128-0800",
-   "code": "E324",
-   "art": "Kolloquium",
-   "titel": "Internationale Wirtschaftsorganisationen",
-   "gruppe": "1",
-   "tag": "Sa",
-   "von": "08:00",
-   "bis": "18:00",
-   "ct": true,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-11-28",
-    "bis": "2026-11-28"
-   },
-   "raum": "Seminarraum E 04 (WiWi Sem Mohl)",
-   "sprache": "deutsch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36689&periodId=237"
-  },
-  {
    "id": "ws-2026-27-e330-vorlesung-1-mi-1000",
    "code": "E330",
    "art": "Vorlesung",

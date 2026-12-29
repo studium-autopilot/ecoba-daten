@@ -162,23 +162,6 @@
    "geprueft": ""
   },
   {
-   "id": "pruefungsplan-ws-2026-27-e324-ht-anmeldung",
-   "titel": "Prüfungsanmeldung E324 Internationale Wirtschaftsorganisationen",
-   "datum": "2026-10-12",
-   "bis": "2026-11-27",
-   "uhrzeit": "",
-   "ort": "Alma",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "E324",
-   "gruppe": "pruefungsamt",
-   "thema": "pflicht",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
-   "quelle_text": "",
-   "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
    "id": "pruefungsplan-ws-2026-27-e360-ht-anmeldung",
    "titel": "Prüfungsanmeldung E360 Stata Course: Regression Analysis with Historical Data",
    "datum": "2026-10-12",
@@ -278,23 +261,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "pruefungsplan-ws-2026-27-e324-ht",
-   "titel": "Prüfung E324 Internationale Wirtschaftsorganisationen",
-   "datum": "2026-11-28",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "",
-   "kategorie": "Prüfung",
-   "status": "offiziell",
-   "code": "E324",
-   "gruppe": "pruefungsamt",
-   "thema": "pflicht",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
-   "quelle_text": "",
-   "info": "Prüfung laut Prüfungsplan der Lehrstühle; Uhrzeit und Form beim Lehrstuhl. Anmeldung in Alma nur vom 12.10.2026 bis 27.11.2026 (eigener Zeitraum).",
    "geprueft": ""
   },
   {

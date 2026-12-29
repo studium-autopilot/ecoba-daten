@@ -3,16 +3,6 @@
  "stand": "2026-12-28",
  "angebote": [
   {
-   "id": "sport-84149a32b5",
-   "kategorie": "sport",
-   "reihe": "Hochschulsport",
-   "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-28",
-   "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit"
-  },
-  {
    "id": "ub-2f94db0697",
    "kategorie": "ub",
    "reihe": "Literaturverwaltungsprogramme",
