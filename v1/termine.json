@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-26"
+   "geprueft": "2026-12-29"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-26"
+   "geprueft": "2026-12-29"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-26"
+   "geprueft": "2026-12-29"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-28"
+   "geprueft": "2026-12-29"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -1543,7 +1543,7 @@
    "thema": "kurse",
    "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/termine/",
    "quelle_text": "",
-   "info": "Anmeldezeitraum für die Intensivsprachkurse des Fremdsprachenzentrums in der vorlesungsfreien Zeit, anrechenbar als Schlüsselqualifikation. Anmeldung in Alma.",
+   "info": "Anmeldezeitraum für die Intensivsprachkurse in der vorlesungsfreien Zeit (Englisch, Französisch, Italienisch, Spanisch, Türkisch), anrechenbar als Schlüsselqualifikation. Anmeldung in Alma.",
    "geprueft": ""
   },
   {

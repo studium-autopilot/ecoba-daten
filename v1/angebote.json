@@ -1,7 +1,17 @@
 {
  "schema": 1,
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "angebote": [
+  {
+   "id": "sport-cf75901ee3",
+   "kategorie": "sport",
+   "reihe": "Hochschulsport",
+   "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
+   "datum": "2026-12-29",
+   "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
+   "gruppe": "hochschulsport",
+   "thema": "freizeit"
+  },
   {
    "id": "ub-2f94db0697",
    "kategorie": "ub",
@@ -664,6 +674,20 @@
    "datum": "2027-02-19",
    "von": "10:00",
    "bis": "11:30",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-c4111fbac7",
+   "kategorie": "ub",
+   "reihe": "ZOERR-Einführungen und Open Educational Resources (OER)",
+   "titel": "Offene Sprechstunde",
+   "datum": "2027-02-23",
+   "von": "12:30",
+   "bis": "13:30",
+   "ort": "online",
+   "online": true,
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"
