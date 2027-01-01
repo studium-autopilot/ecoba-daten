@@ -1,40 +1,16 @@
 {
  "schema": 1,
- "stand": "2026-12-30",
+ "stand": "2027-01-01",
  "angebote": [
   {
-   "id": "sport-12adc8b6c4",
+   "id": "sport-26362b2f00",
    "kategorie": "sport",
    "reihe": "Hochschulsport",
    "titel": "Weihnachtspause / Restplätze (21.12.–06.01.2027)",
-   "datum": "2026-12-30",
+   "datum": "2027-01-01",
    "url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/mitteilungen/#c2173566",
    "gruppe": "hochschulsport",
    "thema": "freizeit"
-  },
-  {
-   "id": "ub-2f94db0697",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-30",
-   "von": "14:00",
-   "bis": "16:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
-  },
-  {
-   "id": "ub-da845dd514",
-   "kategorie": "ub",
-   "reihe": "Literaturverwaltungsprogramme",
-   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
-   "datum": "2026-12-31",
-   "von": "13:00",
-   "bis": "15:00",
-   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
-   "gruppe": "ub",
-   "thema": "kurse"
   },
   {
    "id": "sport-030d269351",
@@ -700,6 +676,18 @@
    "datum": "2027-02-24",
    "von": "14:00",
    "bis": "16:00",
+   "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
+   "gruppe": "ub",
+   "thema": "kurse"
+  },
+  {
+   "id": "ub-c76ea8a6e6",
+   "kategorie": "ub",
+   "reihe": "Literaturverwaltungsprogramme",
+   "titel": "EndNote (für LP anrechenbar) (nach Anmeldung)",
+   "datum": "2027-02-25",
+   "von": "13:00",
+   "bis": "15:00",
    "url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "gruppe": "ub",
    "thema": "kurse"

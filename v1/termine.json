@@ -17,7 +17,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=101386&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-29"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "belegfrist-38967-237-20260901",
@@ -89,7 +89,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90647&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-29"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "belegfrist-96529-237-20260901",
@@ -107,7 +107,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96529&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-28"
+   "geprueft": "2026-12-31"
   },
   {
    "id": "belegfrist-96530-237-20260901",
@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-29"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2026-12-30"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -159,57 +159,6 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
    "quelle_text": "",
    "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "pruefungsplan-ws-2026-27-e360-ht-anmeldung",
-   "titel": "Prüfungsanmeldung E360 Stata Course: Regression Analysis with Historical Data",
-   "datum": "2026-10-12",
-   "bis": "2026-11-29",
-   "uhrzeit": "",
-   "ort": "Alma",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "E360",
-   "gruppe": "pruefungsamt",
-   "thema": "pflicht",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
-   "quelle_text": "",
-   "info": "Eigener Anmeldezeitraum dieser Prüfung laut Prüfungsplan der Lehrstühle, abweichend vom allgemeinen.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-10-27-athene-mentoring-anmeldung-freiwillig",
-   "titel": "Athene Mentoring: Anmeldung für Studentinnen (freiwillig)",
-   "datum": "2026-10-27",
-   "bis": "2026-11-30",
-   "uhrzeit": "",
-   "ort": "bis 30.11. · Anmeldebogen des Team Equity",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "universitaet",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail des Team Equity (Athene Mentoring) vom 27.10.2026",
-   "info": "Mentoring-Programm des Team Equity für Frauen vom Bachelorstudium bis zur Professur, betreut von der nächsthöheren Qualifikationsstufe. Anmeldung mit dem Anmeldebogen des Team Equity.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-11-01-bewerbung-deutschlandstipendium",
-   "titel": "Bewerbung Deutschlandstipendium",
-   "datum": "2026-11-01",
-   "bis": "2026-11-30",
-   "uhrzeit": "",
-   "ort": "online · Bewerbungsportal der Uni Tübingen",
-   "kategorie": "Frist",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "deutschlandstipendium",
-   "thema": "stipendien-ausland",
-   "quelle_url": "https://uni-tuebingen.de/studium/rund-ums-studium/studienfinanzierung/deutschlandstipendium/",
-   "quelle_text": "",
-   "info": "300 € im Monat für SS 2027 und WS 2027/28, einkommensunabhängig; Schnitt bis 1,40 (Erstsemester: Abitur). Bewerbung im Online-Portal mit Lebenslauf und Abiturzeugnis bzw. Transcript.",
    "geprueft": ""
   },
   {
@@ -264,40 +213,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-11-30-fachschaftssitzung",
-   "titel": "Fachschaftssitzung",
-   "datum": "2026-11-30",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 20:15 · Mohlstraße 36, Raum E02",
-   "kategorie": "Fachschaft",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachschaft",
-   "thema": "engagement",
-   "quelle_url": "https://www.ffwtuebingen.de/",
-   "quelle_text": "",
-   "info": "Wöchentliche offene Sitzung der Fachschaft Wirtschaftswissenschaft. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "pruefungsplan-ws-2026-27-e360-ht",
-   "titel": "Prüfung E360 Stata Course: Regression Analysis with Historical Data",
-   "datum": "2026-11-30",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "",
-   "kategorie": "Prüfung",
-   "status": "offiziell",
-   "code": "E360",
-   "gruppe": "pruefungsamt",
-   "thema": "pflicht",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/verwaltung/iv-studierende/zentrales-pruefungsamt/wirtschafts-und-sozialwissenschaftliche-faecher-und-theologien/fachbereich-wirtschaftswissenschaft/pruefungstermine-bachelor-und-masterpruefung/",
-   "quelle_text": "",
-   "info": "Prüfung laut Prüfungsplan der Lehrstühle; Uhrzeit und Form beim Lehrstuhl. Anmeldung in Alma nur vom 12.10.2026 bis 29.11.2026 (eigener Zeitraum).",
-   "geprueft": ""
-  },
-  {
    "id": "2026-12-01-24-stunden-vorlesung-vortraege-rund-um-die-uhr",
    "titel": "24-Stunden-Vorlesung: Vorträge und Workshops rund um die Uhr",
    "datum": "2026-12-01",
@@ -327,57 +242,6 @@
    "quelle_url": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/fachbereich-wirtschaftswissenschaft/wirtschaftswissenschaft/praxis-und-alumni/studierende/veranstaltungen/",
    "quelle_text": "",
    "info": "Austausch- und Stipendienprogramm von Engagement Global mit Projekten für nachhaltige Entwicklung in rund 45 Ländern, für 21- bis 30-Jährige. Online-Bewerbung mit Wunschprojekt.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-01-erasmus-infocafe-nordeuropa-benelux-uk-und-irland",
-   "titel": "Erasmus-Infocafé Nordeuropa, Benelux, UK und Irland: Online-Info zum Auslandsstudium 2027/28",
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "17:00–18:00 · online (Zoom) · Anmeldung über eveeno",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "stipendien-ausland",
-   "quelle_url": "",
-   "quelle_text": "wiwinews Band 96, Eintrag 2 und 3 (09.10. und 16.10.2026)",
-   "info": "Digitales Erasmus-Infocafé des Fachbereichs zu Austauschplätzen in Nordeuropa, Benelux, UK und Irland für 2027/28. Anmeldung über das Online-Formular (eveeno).",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-01-steuern-verstehen-clever-fuers-studium-sparen-mit-rwt",
-   "titel": "Steuern verstehen – clever fürs Studium sparen mit RWT",
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "16:00–18:00 · Raum 209, Mohlstraße 36",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "fachbereich",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Veranstaltungsseite Fachbereich Wirtschaftswissenschaft (abgerufen 27.11.2026); wiwinews Band 97 (27.11.2026)",
-   "info": "Vortrag der Kanzlei RWT, wie Steuern funktionieren und wie Studierende sparen können, mit Fragerunde. Teilnahme auch ohne vorherige Anmeldung möglich.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-01-vortrag-pruefungsperformance-studienberatung",
-   "titel": "Vortrag „Prüfungsperformance – Gut sein, wenn's drauf ankommt“ (Reihe Studieren mit Plan der Studienberatung)",
-   "datum": "2026-12-01",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "18:15–19:45 · Raum 236, Neue Aula (Geschwister-Scholl-Platz) oder online",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "studienberatung",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/beratung-und-info/zentrale-studienberatung/angebote-fuer-studierende/studieren-mit-plan/gut-sein-wenns-drauf-ankommt/",
-   "quelle_text": "",
-   "info": "Vortrag der Zentralen Studienberatung und der Psychotherapeutischen Beratungsstelle des Studierendenwerks zum Abrufen des Wissens in Prüfungen. Teilnahme vor Ort oder online ohne Anmeldung.",
    "geprueft": ""
   },
   {
@@ -2022,6 +1886,23 @@
    "quelle_url": "https://uni-tuebingen.de/einrichtungen/universitaetsbibliothek/lernen-arbeiten/schulungen-beratungen-fuehrungen/gesamtes-schulungsangebot/",
    "quelle_text": "",
    "info": "Online-Kurs des Schreibzentrums zur KI-unterstützten Überarbeitung wissenschaftlicher Texte, zählt als *-Kurs für den TCP-Punkt der UB. Anmeldung über Alma.",
+   "geprueft": ""
+  },
+  {
+   "id": "2027-01-15-internationales-sprachencafe-in-der-ub",
+   "titel": "Internationales Sprachencafé in der UB",
+   "datum": "2027-01-15",
+   "bis": "",
+   "uhrzeit": "",
+   "ort": "14:00–15:30 · Universitätsbibliothek (Wilhelmstraße 32), Foyer (Eingangsbereich links)",
+   "kategorie": "Veranstaltung",
+   "status": "offiziell",
+   "code": "",
+   "gruppe": "fremdsprachen",
+   "thema": "kurse",
+   "quelle_url": "https://uni-tuebingen.de/international/sprachen-lernen/fremdsprachen-lernen/sprachen-kurskonzepte/sprachencafes/",
+   "quelle_text": "",
+   "info": "Offenes Sprachencafé der Abteilung Deutsch als Fremdsprache und des Fremdsprachenzentrums mit Gesprächsgruppen in mehreren Sprachen. Teilnahme ohne Anmeldung, kostenlos.",
    "geprueft": ""
   },
   {
