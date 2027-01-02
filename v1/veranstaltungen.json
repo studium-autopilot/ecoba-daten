@@ -1951,32 +1951,6 @@
    ]
   },
   {
-   "id": "ws-2026-27-e376-sonstige-1-20261202-1000",
-   "code": "E376",
-   "art": "Sonstige",
-   "titel": "A toolkit for writing your Bachelor's thesis in Microeconomics",
-   "gruppe": "1",
-   "tag": "Mi",
-   "von": "10:00",
-   "bis": "16:00",
-   "ct": false,
-   "rhythmus": "Einzeltermin",
-   "zeitraum": {
-    "von": "2026-12-02",
-    "bis": "2026-12-02"
-   },
-   "raum": "PC-Labor (großer Pool) 008 (WiWi Naukler)",
-   "sprache": "englisch",
-   "semester": "WS 2026/27",
-   "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36876&periodId=237",
-   "belegfristen": [
-    {
-     "beginn": "2026-08-01T00:00",
-     "ende": "2026-10-18T23:59"
-    }
-   ]
-  },
-  {
    "id": "ws-2026-27-e376-sonstige-1-20261203-1000",
    "code": "E376",
    "art": "Sonstige",

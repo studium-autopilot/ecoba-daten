@@ -125,7 +125,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=96530&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2027-01-01"
+   "geprueft": "2027-01-02"
   },
   {
    "id": "belegfrist-36709-237-20261001",
@@ -142,7 +142,7 @@
    "quelle_url": "https://alma.uni-tuebingen.de/alma/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=36709&periodId=237",
    "quelle_text": "",
    "info": "",
-   "geprueft": "2027-01-01"
+   "geprueft": "2027-01-02"
   },
   {
    "id": "pruefungsplan-ws-2026-27-b404-ht-anmeldung",
@@ -179,23 +179,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-11-23-mental-health-days",
-   "titel": "Mental Health Days",
-   "datum": "2026-11-23",
-   "bis": "2026-12-02",
-   "uhrzeit": "",
-   "ort": "ab 17:30 · Eröffnung: Beletage der Museumsgesellschaft (Wilhelmstraße 3); weitere Angebote an verschiedenen Orten",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/home/newsfullview-aktuelles/article/mental-health-days-2026/",
-   "quelle_text": "",
-   "info": "Aktionstage der Uni zu mentaler Gesundheit mit Workshops, Vorträgen und Beratungen, Auftakt mit Keynote und Infobörse. Kostenlos, Anmeldung je Angebot, beim Auftakt erwünscht (Plätze begrenzt).",
-   "geprueft": ""
-  },
-  {
    "id": "pruefungsplan-ws-2026-27-ds500-ht-anmeldung",
    "titel": "Prüfungsanmeldung DS500 Data Science Project",
    "datum": "2026-11-25",
@@ -213,22 +196,6 @@
    "geprueft": ""
   },
   {
-   "id": "2026-12-01-24-stunden-vorlesung-vortraege-rund-um-die-uhr",
-   "titel": "24-Stunden-Vorlesung: Vorträge und Workshops rund um die Uhr",
-   "datum": "2026-12-01",
-   "bis": "2026-12-02",
-   "uhrzeit": "",
-   "ort": "ab 10:00 · Festsaal, Alte Aula (Münzgasse 30)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "thema": "engagement",
-   "quelle_url": "",
-   "quelle_text": "Rundmail der Verfassten Studierendenschaft vom 27.11.2026",
-   "info": "Vorträge, Workshops und Diskussionen der Verfassten Studierendenschaft laufen 24 Stunden ohne Pause, mit Abendessen und Frühstück. Die Einladung nennt keine Anmeldung.",
-   "geprueft": ""
-  },
-  {
    "id": "2026-12-01-bewerbung-asa-programm-freiwillig",
    "titel": "Bewerbung ASA-Programm: entwicklungspolitisches Austausch- und Stipendienprogramm (freiwillig)",
    "datum": "2026-12-01",
@@ -242,57 +209,6 @@
    "quelle_url": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/fachbereich-wirtschaftswissenschaft/wirtschaftswissenschaft/praxis-und-alumni/studierende/veranstaltungen/",
    "quelle_text": "",
    "info": "Austausch- und Stipendienprogramm von Engagement Global mit Projekten für nachhaltige Entwicklung in rund 45 Ländern, für 21- bis 30-Jährige. Online-Bewerbung mit Wunschprojekt.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-02-studi-dinner",
-   "titel": "Studi-Dinner: drei Gänge in wechselnden Zweierteams",
-   "datum": "2026-12-02",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "ab 18:00 · Wohnungen der Teams in Tübingen",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/studi-dinner/",
-   "quelle_text": "",
-   "info": "Abend mit drei Gängen, die Zweierteams reihum bei sich zu Hause für andere Teams kochen, organisiert von BeTaBalance. Anmeldung als Team oder einzeln auf der Seite des Hochschulsports.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-02-walk-talk-spaziergang-zum-schokomarkt",
-   "titel": "Walk&Talk: Spaziergang zum Schokomarkt",
-   "datum": "2026-12-02",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "17:00–18:30 · Treffpunkt am Taubenhaus (Neckarinsel)",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "hochschulsport",
-   "thema": "freizeit",
-   "quelle_url": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/hochschulsport/sgm-betabalance/angebote-fuer-studierende/",
-   "quelle_text": "",
-   "info": "Offener Spaziergang von Studierenden für Studierende zum Kennenlernen und Reden, diesmal über den Schokoladenmarkt. Teilnahme ohne Anmeldung.",
-   "geprueft": ""
-  },
-  {
-   "id": "2026-12-02-workshop-prokrastination-studienberatung",
-   "titel": "Workshop „Erstmal noch die Wäsche machen …“: Umgang mit Aufschieben (Reihe Studieren mit Plan der Studienberatung)",
-   "datum": "2026-12-02",
-   "bis": "",
-   "uhrzeit": "",
-   "ort": "09:00–12:45 · Ort folgt",
-   "kategorie": "Veranstaltung",
-   "status": "offiziell",
-   "code": "",
-   "gruppe": "studienberatung",
-   "thema": "kurse",
-   "quelle_url": "https://uni-tuebingen.de/studium/beratung-und-info/zentrale-studienberatung/angebote-fuer-studierende/studieren-mit-plan/erstmal-noch-die-waesche-machen/",
-   "quelle_text": "",
-   "info": "Workshop der Zentralen Studienberatung zum Umgang mit Prokrastination (Aufschiebeverhalten). Anmeldung per Mail an die Zentrale Studienberatung, den Ort gibt es danach.",
    "geprueft": ""
   },
   {
